@@ -202,3 +202,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 accumulator -= GameConstants.FIXED_DT
             }
         }
+
+        var closestDist = 999f
+        var hitRedLine = false

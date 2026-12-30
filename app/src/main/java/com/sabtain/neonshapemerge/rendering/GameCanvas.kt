@@ -172,3 +172,6 @@ fun GameCanvas(
 
                 val borderCol = if (engine.isDailyMode) GameConstants.NeonGold else GameConstants.NeonCyan
                 drawRoundRect(
+                    color = borderCol.copy(alpha = 0.65f),
+                    size = Size(GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT),
+                    cornerRadius = CornerRadius(14f, 14f),

@@ -19,3 +19,6 @@ class EngineCallbacks(
     val onMerge: ((Int, Int) -> Unit)? = null,
     val onSupernova: (() -> Unit)? = null,
     val onGameOver: (() -> Unit)? = null,
+    val onHighScore: ((Boolean, Int) -> Unit)? = null,
+    val onHighTierMerge: ((Int) -> Unit)? = null,
+    val onBoardChanged: (() -> Unit)? = null

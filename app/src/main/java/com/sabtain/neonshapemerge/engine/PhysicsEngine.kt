@@ -154,3 +154,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
     fun computeGhostY(x: Float, r: Float): Float {
         var bestY = GameConstants.BOX_HEIGHT - r
+        for (orb in orbs) {
+            if (orb.dead) continue
+            val dx = x - orb.x

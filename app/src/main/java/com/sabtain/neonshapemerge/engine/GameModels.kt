@@ -19,3 +19,6 @@ data class Orb(
     var angVel: Float = 0f,
     var squash: Float = 0f,
     var flash: Float = 0f
+)
+
+data class Particle(

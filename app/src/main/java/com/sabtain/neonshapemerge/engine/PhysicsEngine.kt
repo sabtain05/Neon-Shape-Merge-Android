@@ -370,3 +370,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     callbacks.onHighTierMerge?.invoke(m.nextLevel + 1)
                 }
                 if (m.nextLevel < 10) {
+                    if (m.nextLevel > maxTierReached) maxTierReached = m.nextLevel
+                    callbacks.onMerge?.invoke(m.nextLevel, combo)
+                    val r = GameConstants.LevelRadii[m.nextLevel]

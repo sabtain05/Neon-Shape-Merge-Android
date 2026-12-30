@@ -85,3 +85,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (queuedAfterNext >= 0) {
             nextLevel = queuedAfterNext
             queuedAfterNext = -1
+        } else {
+            nextLevel = rng.nextInt(0, 4)
+        }

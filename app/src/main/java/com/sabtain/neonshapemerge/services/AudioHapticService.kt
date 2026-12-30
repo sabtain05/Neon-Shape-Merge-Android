@@ -112,3 +112,6 @@ class AudioHapticService(
     }
 
     fun playSwap() {
+        if (isMuted) return
+        vibrate(12, 50)
+        playTone(false, 420.0, 680.0, 0.08, 0.28f)

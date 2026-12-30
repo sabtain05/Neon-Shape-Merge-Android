@@ -40,3 +40,6 @@ class NetworkService(private val storage: StorageService) {
         val generated = "p_${ts}_$salt"
         storage.setString("neon_player_id", generated)
         return generated
+    }
+
+    suspend fun initProfile(): Boolean {

@@ -121,3 +121,6 @@ private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
     }
 }
 
+private fun polygonPath(radius: Float, sides: Int): Path {
+    val path = Path()
+    for (i in 0 until sides) {

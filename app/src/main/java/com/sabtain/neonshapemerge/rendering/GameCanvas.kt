@@ -178,3 +178,6 @@ fun GameCanvas(
                     style = Stroke(width = 3f)
                 )
             }
+        }
+    }
+}

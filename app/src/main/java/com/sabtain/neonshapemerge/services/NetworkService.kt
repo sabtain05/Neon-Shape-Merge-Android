@@ -127,3 +127,6 @@ class NetworkService(private val storage: StorageService) {
         lastTickerMsg = msg
         val body = JSONObject().put("text", msg.take(44)).put("time", now)
         requestJson("POST", "${GameConstants.FIREBASE_DB_URL}/ticker.json", body.toString())
+        fetchNetworkData()
+    }
+

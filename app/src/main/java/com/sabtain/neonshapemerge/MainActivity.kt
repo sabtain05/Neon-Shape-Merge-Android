@@ -259,3 +259,6 @@ fun GameScreen() {
 
         EvolutionRingBar(maxTierReached = engine.maxTierReached, elapsedTime = engine.elapsedTime)
         NetworkPanel(
+            isDailyMode = engine.isDailyMode,
+            totalPlayers = network.totalPlayers,
+            playerId = network.playerId,

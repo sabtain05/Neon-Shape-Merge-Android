@@ -409,3 +409,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     }
 
     private fun spawnShockwave(x: Float, y: Float, maxR: Float, color: Color, life: Float) {
+        shockwaves.add(Shockwave(x, y, 12f, maxR, color, life, life))
+    }
+

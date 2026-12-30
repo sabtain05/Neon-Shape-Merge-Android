@@ -52,3 +52,6 @@ class NetworkService(private val storage: StorageService) {
         return false
     }
 
+    suspend fun registerProfile(rawName: String) {
+        playerId = getOrCreatePlayerId()
+        username = sanitizeName(rawName)

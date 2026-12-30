@@ -49,3 +49,6 @@ class NeonShapeMergeTest {
         assertEquals(11000, engine.score)
     }
 
+    @Test
+    fun holdSwapPreservesQueue() {
+        val engine = PhysicsEngine()

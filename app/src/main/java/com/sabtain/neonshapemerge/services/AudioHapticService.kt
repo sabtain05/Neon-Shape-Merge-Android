@@ -19,3 +19,6 @@ import kotlin.math.min
 import kotlin.math.pow
 import kotlin.math.sin
 import kotlin.random.Random
+
+class AudioHapticService(
+    context: Context,

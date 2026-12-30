@@ -154,3 +154,6 @@ fun NetworkPanel(
                 Text("Players: $totalPlayers", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                 Spacer(modifier = Modifier.height(3.dp))
                 Text("LIVE FEED", color = GameConstants.NeonCyan, fontSize = 10.sp, fontWeight = FontWeight.ExtraBold)
+                if (ticker.isEmpty()) {
+                    Text("Waiting for Tier 8+ merges...", color = Color.White.copy(alpha = 0.45f), fontSize = 10.sp)
+                } else {

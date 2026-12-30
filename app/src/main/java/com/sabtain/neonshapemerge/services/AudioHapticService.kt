@@ -22,3 +22,6 @@ import kotlin.random.Random
 
 class AudioHapticService(
     context: Context,
+    private val storage: StorageService,
+    private val scope: CoroutineScope
+) {

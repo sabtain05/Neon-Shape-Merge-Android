@@ -64,3 +64,6 @@ fun DrawScope.drawNeonOrb(
                     center = specPos,
                     radius = sr * 0.38f
                 ),
+                radius = sr * 0.38f,
+                center = specPos
+            )

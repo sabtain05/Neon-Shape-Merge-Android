@@ -61,3 +61,6 @@ class AudioHapticService(
         delayMs: Long = 0L
     ) {
         if (isMuted) return
+        scope.launch(Dispatchers.Default) {
+            if (delayMs > 0L) delay(delayMs)
+            val count = max(1, (sampleRate * durationSec).toInt())

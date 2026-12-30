@@ -190,3 +190,6 @@ fun GameScreen() {
                 showNameModal = true
             },
             onHoldSwap = {
+                engine.doHoldSwap()
+                frameTick++
+            }

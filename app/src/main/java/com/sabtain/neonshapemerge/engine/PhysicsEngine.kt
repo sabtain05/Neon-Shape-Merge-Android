@@ -61,3 +61,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     }
 
     var activeHighScore: Int
+        get() = if (isDailyMode) highScoreDaily else highScoreClassic
+        set(value) {
+            if (isDailyMode) highScoreDaily = value else highScoreClassic = value

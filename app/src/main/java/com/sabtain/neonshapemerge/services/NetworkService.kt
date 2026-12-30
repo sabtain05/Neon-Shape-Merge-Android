@@ -124,3 +124,6 @@ class NetworkService(private val storage: StorageService) {
         val diff = now - lastTickerMs
         if (diff < 5000L || (msg == lastTickerMsg && diff < 30_000L)) return
         lastTickerMs = now
+        lastTickerMsg = msg
+        val body = JSONObject().put("text", msg.take(44)).put("time", now)
+        requestJson("POST", "${GameConstants.FIREBASE_DB_URL}/ticker.json", body.toString())

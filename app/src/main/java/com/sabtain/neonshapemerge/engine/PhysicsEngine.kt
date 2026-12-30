@@ -235,3 +235,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         val drag = exp(-2.6f * dt)
         for (p in particles) {
             p.vx *= drag; p.vy *= drag
+            p.x += p.vx * dt; p.y += p.vy * dt
+            p.life -= dt
+        }

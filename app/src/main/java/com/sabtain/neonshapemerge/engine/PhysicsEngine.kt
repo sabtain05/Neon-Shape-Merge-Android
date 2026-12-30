@@ -67,3 +67,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         }
 
     fun seedForMode(timeMillis: Long = System.currentTimeMillis()) {
+        activeDaySeed = utcDateSeed(timeMillis)
+        if (isDailyMode) {
+            rng.seed(activeDaySeed.toUInt() xor 0x51A7F3C1u)

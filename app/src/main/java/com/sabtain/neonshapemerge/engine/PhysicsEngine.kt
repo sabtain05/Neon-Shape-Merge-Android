@@ -73,3 +73,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         } else {
             rng.seed(timeMillis.toUInt() xor 0x9E3779B9u)
         }
+    }
+
+    fun setAimX(boxLocalX: Float) {

@@ -10,3 +10,6 @@ android {
 
     defaultConfig {
         applicationId = "com.sabtain.neonshapemerge"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1

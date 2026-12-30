@@ -19,3 +19,6 @@ import kotlin.math.sin
 
 fun DrawScope.drawNeonOrb(
     center: Offset,
+    radius: Float,
+    level: Int,
+    scaleFactor: Float = 1f,

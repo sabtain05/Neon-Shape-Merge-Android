@@ -205,3 +205,6 @@ fun GameScreen() {
                     awaitEachGesture {
                         val down = awaitFirstDown()
                         if (engine.phase == GamePhase.PLAYING && !showNameModal) {
+                            engine.setAimX(toBoxX(down.position.x))
+                        }
+                        var current = down

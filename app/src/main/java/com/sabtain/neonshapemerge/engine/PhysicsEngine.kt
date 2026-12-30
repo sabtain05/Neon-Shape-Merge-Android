@@ -301,3 +301,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     if (imp > 95f) {
                         c.squash = min(0.26f, imp / 1300f)
                         if (imp > maxImpact) { maxImpact = imp; maxImpactLvl = c.level }
+                    }
+                }
+            }

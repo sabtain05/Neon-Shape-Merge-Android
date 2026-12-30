@@ -82,3 +82,6 @@ class NetworkService(private val storage: StorageService) {
         val shallow = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/players.json?shallow=true")
         val classic = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/leaderboard_classic.json?orderBy=%22score%22&limitToLast=10")
         val daily = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/leaderboard_daily/$dayKey.json?orderBy=%22score%22&limitToLast=10")
+        val tick = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/ticker.json?orderBy=%22time%22&limitToLast=5")
+
+        shallow?.let { runCatching { JSONObject(it) }.getOrNull()?.let { obj -> totalPlayers = obj.length() } }

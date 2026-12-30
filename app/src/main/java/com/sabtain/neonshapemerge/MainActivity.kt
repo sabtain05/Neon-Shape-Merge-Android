@@ -112,3 +112,6 @@ fun GameScreen() {
         if (canvasSize.width == 0 || canvasSize.height == 0) return GameConstants.BOX_WIDTH * 0.5f
         val sc = min(canvasSize.width / GameConstants.BOX_WIDTH, canvasSize.height / GameConstants.BOX_HEIGHT)
         val offX = (canvasSize.width - GameConstants.BOX_WIDTH * sc) * 0.5f
+        return (px - offX) / max(sc, 0.001f)
+    }
+

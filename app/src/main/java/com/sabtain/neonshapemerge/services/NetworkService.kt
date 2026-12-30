@@ -184,3 +184,6 @@ class NetworkService(private val storage: StorageService) {
             val list = mutableListOf<Pair<Long, String>>()
             val keys = obj.keys()
             while (keys.hasNext()) {
+                val item = obj.optJSONObject(keys.next()) ?: continue
+                val text = item.optString("text", "").take(44)
+                val time = item.optLong("time", 0L)

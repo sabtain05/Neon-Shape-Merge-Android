@@ -136,3 +136,6 @@ fun GameScreen() {
         loadScores()
         val saved = storage.getString(boardKey(engine.isDailyMode))
         if (saved == null || !engine.deserializeBoard(saved)) engine.phase = GamePhase.TITLE
+
+        val hasName = network.initProfile()
+        if (!hasName) {

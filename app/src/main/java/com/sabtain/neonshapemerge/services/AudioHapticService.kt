@@ -79,3 +79,6 @@ class AudioHapticService(
             try {
                 val track = AudioTrack.Builder()
                     .setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_GAME)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)

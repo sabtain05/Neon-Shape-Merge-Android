@@ -109,3 +109,6 @@ fun GameCanvas(
                         val r = GameConstants.LevelRadii[engine.currentLevel]
                         val ghostY = engine.computeGhostY(engine.hoverX, r)
                         val curCol = GameConstants.LevelColors[engine.currentLevel]
+                        var ly = GameConstants.SPAWN_OFFSET_Y + r
+                        while (ly < ghostY - r) {
+                            drawLine(

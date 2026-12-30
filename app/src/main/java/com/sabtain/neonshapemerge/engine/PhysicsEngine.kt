@@ -253,3 +253,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         }
         floatingTexts.removeAll { it.life <= 0f }
     }
+
+    fun stepPhysics(dt: Float) {
+        val sdt = dt / GameConstants.SUBSTEPS

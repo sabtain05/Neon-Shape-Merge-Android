@@ -37,3 +37,6 @@ import com.sabtain.neonshapemerge.rendering.MiniOrb
 
 @Composable
 fun TopHudBar(
+    score: Int,
+    highScore: Int,
+    rival: RivalInfo,

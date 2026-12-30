@@ -7,3 +7,6 @@ object GameConstants {
     const val BOX_HEIGHT = 750f
     const val DANGER_OFFSET_Y = 88f
     const val SPAWN_OFFSET_Y = 26f
+    const val GRAVITY = 2000f
+    const val FIXED_DT = 1f / 120f
+    const val SUBSTEPS = 8

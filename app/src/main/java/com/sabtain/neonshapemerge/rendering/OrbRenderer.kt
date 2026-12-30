@@ -91,3 +91,6 @@ fun DrawScope.drawNeonOrb(
     }
 }
 
+private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
+    val col = Color.White.copy(alpha = 0.92f * alpha)
+    val sw = max(1.2f, r * 0.085f)

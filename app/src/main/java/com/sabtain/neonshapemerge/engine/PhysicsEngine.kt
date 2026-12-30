@@ -304,3 +304,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     }
                 }
             }
+
+            for (i in 0 until orbs.size) {
+                val a = orbs[i]

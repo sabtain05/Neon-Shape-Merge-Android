@@ -61,3 +61,6 @@ class NeonShapeMergeTest {
         val third = engine.nextLevel
         engine.doHoldSwap()
         assertEquals(-1, engine.holdLevel)
+        assertEquals(2, engine.currentLevel)
+        assertEquals(4, engine.nextLevel)
+        assertEquals(third, engine.queuedAfterNext)

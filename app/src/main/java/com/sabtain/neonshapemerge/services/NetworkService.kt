@@ -139,3 +139,6 @@ class NetworkService(private val storage: StorageService) {
             }
         }
         return if (currentScore > 0 && board.isNotEmpty()) RivalInfo(isRankOne = true) else RivalInfo()
+    }
+
+    private suspend fun requestJson(method: String, urlStr: String, body: String? = null): String? =

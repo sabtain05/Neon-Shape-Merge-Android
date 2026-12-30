@@ -10,3 +10,6 @@ class StorageService(context: Context) {
     fun getString(key: String): String? = prefs.getString(key, null)
 
     fun getInt(key: String, fallback: Int = 0): Int = prefs.getInt(key, fallback)
+
+    fun getBool(key: String, fallback: Boolean = false): Boolean = prefs.getBoolean(key, fallback)
+

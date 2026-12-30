@@ -352,3 +352,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             }
         }
 
+        if (maxImpact > 85f) callbacks.onCollision?.invoke(maxImpact, maxImpactLvl)
+        orbs.removeAll { it.dead }
+

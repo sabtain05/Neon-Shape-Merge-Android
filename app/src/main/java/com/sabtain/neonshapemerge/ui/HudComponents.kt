@@ -166,3 +166,6 @@ fun NetworkPanel(
             Column(modifier = Modifier.weight(6f)) {
                 Text(if (isDailyMode) "DAILY TOP 5" else "CLASSIC TOP 5", color = modeCol, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)
                 if (board.isEmpty()) {
+                    Text("No scores yet", color = Color.White.copy(alpha = 0.5f), fontSize = 11.sp)
+                } else {
+                    board.take(5).forEachIndexed { i, entry ->

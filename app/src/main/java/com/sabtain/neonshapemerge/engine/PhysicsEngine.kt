@@ -28,3 +28,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     var phase: GamePhase = GamePhase.TITLE
     var isDailyMode: Boolean = false
     var activeDaySeed: Int = utcDateSeed()
+    val rng = Xoshiro128()
+
+    val orbs = mutableListOf<Orb>()

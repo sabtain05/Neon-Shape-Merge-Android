@@ -226,3 +226,6 @@ fun NameModalDialog(
                     modifier = Modifier.weight(1f)
                 ) {
                     Text("SAVE & PLAY", fontWeight = FontWeight.ExtraBold)
+                }
+            }
+        }

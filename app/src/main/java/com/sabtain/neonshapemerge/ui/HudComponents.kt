@@ -163,3 +163,6 @@ fun NetworkPanel(
                 }
             }
 
+            Column(modifier = Modifier.weight(6f)) {
+                Text(if (isDailyMode) "DAILY TOP 5" else "CLASSIC TOP 5", color = modeCol, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)
+                if (board.isEmpty()) {

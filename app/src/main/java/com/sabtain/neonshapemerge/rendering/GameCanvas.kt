@@ -103,3 +103,6 @@ fun GameCanvas(
                             cap = StrokeCap.Round
                         )
                         dx += 22f
+                    }
+
+                    if (engine.phase == GamePhase.PLAYING && engine.dropTimer <= 0f) {

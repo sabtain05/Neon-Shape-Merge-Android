@@ -46,3 +46,6 @@ import com.sabtain.neonshapemerge.services.AudioHapticService
 import com.sabtain.neonshapemerge.services.NetworkService
 import com.sabtain.neonshapemerge.services.StorageService
 import com.sabtain.neonshapemerge.ui.EvolutionRingBar
+import com.sabtain.neonshapemerge.ui.NameModalDialog
+import com.sabtain.neonshapemerge.ui.NetworkPanel
+import com.sabtain.neonshapemerge.ui.TopHudBar

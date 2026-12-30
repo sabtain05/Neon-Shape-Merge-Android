@@ -88,3 +88,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         } else {
             nextLevel = rng.nextInt(0, 4)
         }
+        setAimX(hoverX)
+    }
+

@@ -124,3 +124,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         holdLevel = -1
         queuedAfterNext = -1
         maxTierReached = 0
+        phase = GamePhase.PLAYING
+        seedForMode(timeMillis)
+        currentLevel = rng.nextInt(0, 4)

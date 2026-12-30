@@ -394,3 +394,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             if (score > activeHighScore) {
                 activeHighScore = score
                 callbacks.onHighScore?.invoke(isDailyMode, score)
+            }
+            callbacks.onBoardChanged?.invoke()
+        }

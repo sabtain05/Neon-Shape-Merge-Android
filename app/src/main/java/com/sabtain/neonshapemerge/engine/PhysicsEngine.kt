@@ -298,3 +298,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     c.vx *= GameConstants.FRICTION
                     c.armed = true
                     c.angVel += (c.vx / max(c.radius, 12f) - c.angVel) * 0.15f
+                    if (imp > 95f) {
+                        c.squash = min(0.26f, imp / 1300f)
+                        if (imp > maxImpact) { maxImpact = imp; maxImpactLvl = c.level }

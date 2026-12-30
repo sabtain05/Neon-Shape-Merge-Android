@@ -133,3 +133,6 @@ fun GameCanvas(
                             radius = GameConstants.LevelRadii[engine.currentLevel],
                             level = engine.currentLevel,
                             angleRad = engine.elapsedTime * 0.8f,
+                            flash = 0.08f
+                        )
+                    }

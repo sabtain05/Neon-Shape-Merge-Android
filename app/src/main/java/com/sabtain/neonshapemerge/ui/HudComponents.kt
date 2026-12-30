@@ -142,3 +142,6 @@ fun NetworkPanel(
     val modeCol = if (isDailyMode) GameConstants.NeonGold else GameConstants.NeonCyan
     Column(
         modifier = Modifier
+            .fillMaxWidth()
+            .background(GameConstants.PanelBg)
+            .border(1.dp, GameConstants.NeonCyan.copy(alpha = 0.35f))

@@ -271,3 +271,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
                 if (c.x - c.radius < 0f) {
                     val imp = abs(c.vx)
+                    c.x = c.radius
+                    c.vx *= -GameConstants.RESTITUTION
+                    c.vy *= GameConstants.FRICTION

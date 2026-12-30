@@ -292,3 +292,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 }
 
                 if (c.y + c.radius > GameConstants.BOX_HEIGHT) {
+                    val imp = abs(c.vy)
+                    c.y = GameConstants.BOX_HEIGHT - c.radius
+                    c.vy *= -GameConstants.RESTITUTION

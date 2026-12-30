@@ -40,3 +40,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     var queuedAfterNext = -1
     var holdLevel = -1
     var maxTierReached = 0
+
+    var hoverX = GameConstants.BOX_WIDTH * 0.5f
+    var dropTimer = 0f

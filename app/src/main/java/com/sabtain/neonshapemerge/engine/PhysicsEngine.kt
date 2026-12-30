@@ -457,3 +457,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         currentLevel = (parts[2].toIntOrNull() ?: 0).coerceIn(0, 4)
         nextLevel = (parts[3].toIntOrNull() ?: 0).coerceIn(0, 4)
         holdLevel = (parts[4].toIntOrNull() ?: -1).let { if (it in -1..4) it else -1 }
+        queuedAfterNext = (parts[5].toIntOrNull() ?: -1).let { if (it in -1..4) it else -1 }
+        maxTierReached = (parts[6].toIntOrNull() ?: 0).coerceIn(0, 9)
+        for (i in 0 until 4) rng.state[i] = parts[7 + i].toUIntOrNull() ?: 0u

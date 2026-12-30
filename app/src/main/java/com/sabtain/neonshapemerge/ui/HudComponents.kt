@@ -223,3 +223,6 @@ fun NameModalDialog(
                 Button(
                     onClick = onSave,
                     colors = ButtonDefaults.buttonColors(containerColor = GameConstants.NeonCyan, contentColor = Color(0xFF06101F)),
+                    modifier = Modifier.weight(1f)
+                ) {
+                    Text("SAVE & PLAY", fontWeight = FontWeight.ExtraBold)

@@ -160,3 +160,6 @@ class NetworkService(private val storage: StorageService) {
                     if (text.isEmpty() || text == "null") null else text
                 } else null
             } catch (_: Exception) {
+                null
+            } finally {
+                conn?.disconnect()

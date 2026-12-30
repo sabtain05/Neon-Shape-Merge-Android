@@ -28,3 +28,6 @@ fun DrawScope.drawNeonOrb(
     alpha: Float = 1f
 ) {
     val sr = radius * scaleFactor
+    if (sr < 1f || alpha <= 0.01f) return
+    val baseCol = GameConstants.LevelColors[level.coerceIn(0, 9)]
+    val sqX = 1f + squash

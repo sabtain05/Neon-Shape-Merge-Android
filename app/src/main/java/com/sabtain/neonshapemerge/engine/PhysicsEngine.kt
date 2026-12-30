@@ -136,3 +136,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (phase != GamePhase.PLAYING || dropTimer > 0f) return false
         val r = GameConstants.LevelRadii[currentLevel]
         val cx = hoverX.coerceIn(r + 5f, GameConstants.BOX_WIDTH - r - 5f)
+        orbs.add(
+            Orb(
+                x = cx, y = GameConstants.SPAWN_OFFSET_Y,

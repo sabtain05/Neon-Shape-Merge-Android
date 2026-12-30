@@ -445,3 +445,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             val ang = f[5].toFloatOrNull() ?: continue
             val angV = f[6].toFloatOrNull() ?: continue
             val armedInt = f[7].toIntOrNull() ?: continue
+            if (lvl in 0..9) {
+                val r = GameConstants.LevelRadii[lvl]
+                loaded.add(Orb(rx, ry, vx, vy, lvl, r, r * r, armed = armedInt != 0, scaleAnim = 1f, angle = ang, angVel = angV))

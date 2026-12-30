@@ -34,3 +34,6 @@ class Xoshiro128 {
         state[3] = rotl(state[3], 11)
         return res
     }
+
+    fun nextInt(lo: Int, hi: Int): Int {
+        val span = (hi - lo + 1).toUInt()

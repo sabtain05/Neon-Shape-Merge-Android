@@ -46,3 +46,6 @@ class AudioHapticService(
 
     private fun vibrate(ms: Long, amplitude: Int) {
         if (isMuted) return
+        try {
+            vibrator?.vibrate(VibrationEffect.createOneShot(ms, amplitude.coerceIn(1, 255)))
+        } catch (_: Exception) {

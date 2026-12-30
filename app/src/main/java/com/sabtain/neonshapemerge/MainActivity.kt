@@ -241,3 +241,6 @@ fun GameScreen() {
                     }
                 }
             } else if (engine.phase == GamePhase.GAME_OVER) {
+                Box(
+                    modifier = Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.80f)).clickable { storage.remove(boardKey(engine.isDailyMode)); engine.reset(); frameTick++ },
+                    contentAlignment = Alignment.Center

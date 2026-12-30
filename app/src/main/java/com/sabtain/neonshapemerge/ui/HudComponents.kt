@@ -118,3 +118,6 @@ private fun SlotBox(label: String, borderCol: Color, orbLevel: Int, angle: Float
 }
 
 @Composable
+fun EvolutionRingBar(maxTierReached: Int, elapsedTime: Float) {
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 4.dp),

@@ -136,3 +136,6 @@ class AudioHapticService(
         playTone(false, pitch, pitch * 1.02, 0.24, 0.42f)
         playTone(true, pitch * 1.5, pitch * 1.51, 0.18, 0.22f, 15L)
         if (level >= 4) {
+            playTone(false, 132.0 - min(level, 9) * 5.0, 42.0, 0.24, 0.42f)
+        }
+    }

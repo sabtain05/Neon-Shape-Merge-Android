@@ -64,3 +64,6 @@ class NetworkService(private val storage: StorageService) {
         )
         syncLeaderboardName("/leaderboard_classic/$playerId.json")
         syncLeaderboardName("/leaderboard_daily/${utcDateSeed()}/$playerId.json")
+        fetchNetworkData()
+    }
+

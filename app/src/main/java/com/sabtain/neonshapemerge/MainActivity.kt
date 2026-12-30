@@ -61,3 +61,6 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent { GameScreen() }
     }
+}
+
+@Composable

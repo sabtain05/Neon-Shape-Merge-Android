@@ -322,3 +322,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                             a.dead = true; b.dead = true
                             merges.add(MergeEvent((a.x + b.x) * 0.5f, (a.y + b.y) * 0.5f, a.level + 1, a.vx, a.vy, b.vx, b.vy))
                             continue
+                        }
+                        val nx = dx / dist; val ny = dy / dist
+                        val overlap = rSum - dist

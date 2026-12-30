@@ -46,3 +46,6 @@ fun utcDateSeed(timeMillis: Long = System.currentTimeMillis()): Int {
     cal.timeInMillis = timeMillis
     val y = cal.get(Calendar.YEAR)
     val m = cal.get(Calendar.MONTH) + 1
+    val d = cal.get(Calendar.DAY_OF_MONTH)
+    return y * 10000 + m * 100 + d
+}

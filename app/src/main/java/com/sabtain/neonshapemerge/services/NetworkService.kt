@@ -190,3 +190,6 @@ class NetworkService(private val storage: StorageService) {
                 if (text.isNotEmpty()) list.add(time to text)
             }
             return list.sortedByDescending { it.first }.take(5).map { it.second }
+        }
+    }
+}

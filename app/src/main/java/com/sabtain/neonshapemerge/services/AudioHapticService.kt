@@ -151,3 +151,6 @@ class AudioHapticService(
 
     fun playGameOver() {
         if (isMuted) return
+        vibrate(80, 200)
+        val notes = doubleArrayOf(440.0, 392.0, 329.63, 220.0)
+        notes.forEachIndexed { i, n ->

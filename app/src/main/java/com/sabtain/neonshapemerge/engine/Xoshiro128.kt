@@ -16,3 +16,6 @@ class Xoshiro128 {
         return z xor (z shr 16)
     }
 
+    fun seed(seedValue: UInt) {
+        val box = uintArrayOf(seedValue)
+        for (i in 0 until 4) {

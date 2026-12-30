@@ -160,3 +160,6 @@ fun GameCanvas(
                     val textPaint = Paint().apply {
                         isAntiAlias = true
                         textAlign = Paint.Align.CENTER
+                        textSize = 24f
+                        typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+                    }

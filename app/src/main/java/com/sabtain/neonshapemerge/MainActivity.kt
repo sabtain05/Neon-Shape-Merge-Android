@@ -193,3 +193,6 @@ fun GameScreen() {
                 engine.doHoldSwap()
                 frameTick++
             }
+        )
+
+        Box(

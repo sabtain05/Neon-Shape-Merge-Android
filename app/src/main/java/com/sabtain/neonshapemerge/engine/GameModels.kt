@@ -16,3 +16,6 @@ data class Orb(
     var armed: Boolean = false,
     var scaleAnim: Float = 0f,
     var angle: Float = 0f,
+    var angVel: Float = 0f,
+    var squash: Float = 0f,
+    var flash: Float = 0f

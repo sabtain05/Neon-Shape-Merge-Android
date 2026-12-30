@@ -106,3 +106,6 @@ fun GameScreen() {
         val saved = storage.getString(boardKey(engine.isDailyMode))
         if (saved == null || !engine.deserializeBoard(saved)) engine.reset()
         frameTick++
+    }
+
+    fun toBoxX(px: Float): Float {

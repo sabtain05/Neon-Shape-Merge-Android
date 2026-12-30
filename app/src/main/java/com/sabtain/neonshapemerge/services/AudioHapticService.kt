@@ -73,3 +73,6 @@ class AudioHapticService(
                 val wave = if (triangle) (2.0 / PI) * asin(sin(phase)) else sin(phase)
                 val attack = min(1.0, (i.toDouble() / sampleRate) / 0.005)
                 val decay = 0.001.pow(t)
+                samples[i] = (wave * attack * decay * gain * Short.MAX_VALUE).toInt()
+                    .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt()).toShort()
+            }

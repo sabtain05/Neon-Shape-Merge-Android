@@ -76,3 +76,6 @@ class AudioHapticService(
                 samples[i] = (wave * attack * decay * gain * Short.MAX_VALUE).toInt()
                     .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt()).toShort()
             }
+            try {
+                val track = AudioTrack.Builder()
+                    .setAudioAttributes(

@@ -19,3 +19,6 @@ class NeonShapeMergeTest {
         repeat(20) {
             assertEquals(a.nextInt(0, 4), b.nextInt(0, 4))
         }
+    }
+
+    @Test

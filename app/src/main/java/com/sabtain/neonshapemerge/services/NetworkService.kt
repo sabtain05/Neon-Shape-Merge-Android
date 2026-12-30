@@ -142,3 +142,6 @@ class NetworkService(private val storage: StorageService) {
     }
 
     private suspend fun requestJson(method: String, urlStr: String, body: String? = null): String? =
+        withContext(Dispatchers.IO) {
+            var conn: HttpURLConnection? = null
+            try {

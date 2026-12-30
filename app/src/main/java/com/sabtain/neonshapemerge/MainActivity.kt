@@ -172,3 +172,6 @@ fun GameScreen() {
             score = engine.score,
             highScore = engine.activeHighScore,
             rival = network.computeNextRival(engine.isDailyMode, engine.score),
+            isDailyMode = engine.isDailyMode,
+            isMuted = isMuted,
+            holdLevel = engine.holdLevel,

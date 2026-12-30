@@ -118,3 +118,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         comboTimer = 0f
         dangerGlow = 0f
         dropTimer = 0.15f
+        hitstopTimer = 0f
+        screenShake = 0f
+        accumulator = 0f

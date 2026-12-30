@@ -247,3 +247,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         }
         shockwaves.removeAll { it.life <= 0f }
 
+        for (t in floatingTexts) {
+            t.y -= 36f * dt
+            t.life -= dt

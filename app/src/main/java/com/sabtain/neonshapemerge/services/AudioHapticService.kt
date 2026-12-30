@@ -97,3 +97,6 @@ class AudioHapticService(
                 track.write(samples, 0, samples.size)
                 track.play()
                 delay((durationSec * 1000).toLong() + 40L)
+                track.stop()
+                track.release()
+            } catch (_: Exception) {

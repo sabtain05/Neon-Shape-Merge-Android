@@ -127,3 +127,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         phase = GamePhase.PLAYING
         seedForMode(timeMillis)
         currentLevel = rng.nextInt(0, 4)
+        nextLevel = rng.nextInt(0, 4)
+        hoverX = GameConstants.BOX_WIDTH * 0.5f
+        callbacks.onBoardChanged?.invoke()

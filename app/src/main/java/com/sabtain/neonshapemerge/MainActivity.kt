@@ -76,3 +76,6 @@ fun GameScreen() {
     var isMuted by remember { mutableStateOf(audio.isMuted) }
     var showNameModal by remember { mutableStateOf(false) }
     var nameModalIsEdit by remember { mutableStateOf(false) }
+    var nameInput by remember { mutableStateOf("") }
+    var canvasSize by remember { mutableStateOf(IntSize.Zero) }
+

@@ -109,3 +109,6 @@ private fun SlotBox(label: String, borderCol: Color, orbLevel: Int, angle: Float
         .background(GameConstants.PanelBg.copy(alpha = 0.92f))
         .border(1.2.dp, borderCol.copy(alpha = 0.7f), RoundedCornerShape(10.dp))
         .let { if (onClick != null) it.clickable(onClick = onClick) else it }
+    Column(modifier = mod, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+        Text(label, color = borderCol, fontSize = 9.sp, fontWeight = FontWeight.ExtraBold)
+        Spacer(modifier = Modifier.height(2.dp))

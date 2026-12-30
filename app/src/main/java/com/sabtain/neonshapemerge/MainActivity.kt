@@ -85,3 +85,6 @@ fun GameScreen() {
         engine.highScoreClassic = storage.getInt("neon_high_classic", 0)
         engine.highScoreDaily = storage.getInt("neon_high_daily_${utcDateSeed()}", 0)
     }
+
+    fun saveScores() {
+        storage.setInt("neon_high_classic", engine.highScoreClassic)

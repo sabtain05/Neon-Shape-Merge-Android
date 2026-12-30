@@ -97,3 +97,6 @@ class NetworkService(private val storage: StorageService) {
             val obj = runCatching { JSONObject(it) }.getOrNull()
             if (obj != null && !obj.has("error")) ticker = parseTickerJson(obj)
         }
+    }
+
+    suspend fun submitScore(isDaily: Boolean, score: Int) {

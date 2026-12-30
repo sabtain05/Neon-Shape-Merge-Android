@@ -145,3 +145,6 @@ class AudioHapticService(
         vibrate(120, 255)
         playTone(false, 523.25, 523.25, 0.65, 0.40f)
         playTone(true, 659.25, 659.25, 0.65, 0.32f, 30L)
+        playTone(false, 1046.5, 1046.5, 0.70, 0.36f, 60L)
+        playTone(false, 110.0, 32.0, 0.60, 0.50f)
+    }

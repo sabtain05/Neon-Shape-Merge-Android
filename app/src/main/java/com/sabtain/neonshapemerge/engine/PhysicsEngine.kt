@@ -346,3 +346,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                                 a.squash = max(a.squash, sq); b.squash = max(b.squash, sq)
                                 if (imp > maxImpact) { maxImpact = imp; maxImpactLvl = max(a.level, b.level) }
                             }
+                        }
+                    }
+                }

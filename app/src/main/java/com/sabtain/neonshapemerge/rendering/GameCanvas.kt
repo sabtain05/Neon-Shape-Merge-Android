@@ -46,3 +46,6 @@ fun GameCanvas(
         val shakeY = if (engine.screenShake > 0.01f) (Random.nextFloat() * 2f - 1f) * engine.screenShake else 0f
 
         translate(offsetX + shakeX * scale, offsetY + shakeY * scale) {
+            scale(scale, scale, pivot = Offset.Zero) {
+                val boxPath = Path().apply {
+                    addRoundRect(RoundRect(Rect(0f, 0f, GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT), CornerRadius(14f, 14f)))

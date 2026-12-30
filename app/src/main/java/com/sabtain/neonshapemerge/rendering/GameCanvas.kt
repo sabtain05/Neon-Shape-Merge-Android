@@ -82,3 +82,6 @@ fun GameCanvas(
 
                     if (engine.dangerGlow > 0.01f) {
                         val pulse = 0.35f + 0.25f * sin(engine.elapsedTime * 10f)
+                        drawRect(
+                            brush = Brush.verticalGradient(
+                                colors = listOf(GameConstants.DangerRed.copy(alpha = (engine.dangerGlow * pulse).coerceIn(0f, 0.7f)), Color.Transparent),

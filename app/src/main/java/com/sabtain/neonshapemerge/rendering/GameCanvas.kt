@@ -124,3 +124,6 @@ fun GameCanvas(
                     }
 
                     for (orb in engine.orbs) {
+                        drawNeonOrb(Offset(orb.x, orb.y), orb.radius, orb.level, orb.scaleAnim, orb.angle, orb.squash, orb.flash)
+                    }
+

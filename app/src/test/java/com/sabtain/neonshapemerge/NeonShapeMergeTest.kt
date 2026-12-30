@@ -79,3 +79,6 @@ class NeonShapeMergeTest {
         assertTrue(restored.deserializeBoard(raw))
         assertEquals(1240, restored.score)
         assertEquals(3, restored.holdLevel)
+        assertEquals(1, restored.orbs.size)
+        assertEquals(2, restored.orbs.first().level)
+    }

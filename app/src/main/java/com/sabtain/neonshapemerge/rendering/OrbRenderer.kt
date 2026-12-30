@@ -55,3 +55,6 @@ fun DrawScope.drawNeonOrb(
                 ),
                 radius = sr,
                 center = Offset.Zero
+            )
+
+            val specPos = Offset(-sr * 0.30f, -sr * 0.32f)

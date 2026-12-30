@@ -415,3 +415,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     fun serializeBoard(): String {
         val sb = StringBuilder()
         sb.append("$activeDaySeed|$score|$currentLevel|$nextLevel|$holdLevel|")
+        sb.append("$queuedAfterNext|$maxTierReached|")
+        sb.append("${rng.state[0]}|${rng.state[1]}|${rng.state[2]}|${rng.state[3]}|${orbs.size}|")
+        for (c in orbs) {

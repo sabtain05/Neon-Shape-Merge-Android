@@ -325,3 +325,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                         }
                         val nx = dx / dist; val ny = dy / dist
                         val overlap = rSum - dist
+                        val totalM = a.mass + b.mass
+                        a.x -= nx * overlap * (b.mass / totalM)
+                        a.y -= ny * overlap * (b.mass / totalM)

@@ -139,3 +139,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         orbs.add(
             Orb(
                 x = cx, y = GameConstants.SPAWN_OFFSET_Y,
+                level = currentLevel, radius = r, mass = r * r,
+                angVel = Random.nextInt(-15, 16) * 0.05f,
+                squash = 0.18f, flash = 0.25f

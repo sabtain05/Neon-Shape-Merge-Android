@@ -208,3 +208,6 @@ fun NameModalDialog(
         ) {
             Text("NEON NETWORK", color = GameConstants.NeonCyan, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
             Spacer(modifier = Modifier.height(6.dp))
+            Text("Enter your username for Global & Daily Leaderboards", color = Color.White.copy(alpha = 0.68f), fontSize = 13.sp, textAlign = TextAlign.Center)
+            Spacer(modifier = Modifier.height(14.dp))
+            OutlinedTextField(

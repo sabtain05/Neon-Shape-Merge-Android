@@ -175,3 +175,6 @@ class NetworkService(private val storage: StorageService) {
                 val item = obj.optJSONObject(key) ?: continue
                 val name = item.optString("name", "Anon").take(15)
                 val sc = item.optInt("score", 0)
+                if (sc in 1..500_000) list.add(LeaderboardEntry(key, name, sc))
+            }
+            return list.sortedByDescending { it.score }.take(10)

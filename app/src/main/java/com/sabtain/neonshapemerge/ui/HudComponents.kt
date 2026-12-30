@@ -40,3 +40,6 @@ fun TopHudBar(
     score: Int,
     highScore: Int,
     rival: RivalInfo,
+    isDailyMode: Boolean,
+    isMuted: Boolean,
+    holdLevel: Int,

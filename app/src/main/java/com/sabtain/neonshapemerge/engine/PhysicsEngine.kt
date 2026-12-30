@@ -46,3 +46,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     var hitstopTimer = 0f
     var score = 0
     var highScoreClassic = 0
+    var highScoreDaily = 0
+    var combo = 0
+    var comboTimer = 0f

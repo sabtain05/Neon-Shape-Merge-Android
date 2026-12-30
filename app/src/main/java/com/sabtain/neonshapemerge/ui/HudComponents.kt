@@ -103,3 +103,6 @@ private fun PillButton(label: String, color: Color, onClick: () -> Unit) {
 
 @Composable
 private fun SlotBox(label: String, borderCol: Color, orbLevel: Int, angle: Float, onClick: (() -> Unit)?) {
+    val mod = Modifier
+        .size(width = 50.dp, height = 56.dp)
+        .clip(RoundedCornerShape(10.dp))

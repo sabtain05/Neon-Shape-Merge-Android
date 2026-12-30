@@ -202,3 +202,6 @@ fun NameModalDialog(
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(16.dp))
                 .background(Color(0xF50F162C))
+                .border(1.2.dp, GameConstants.NeonCyan.copy(alpha = 0.55f), RoundedCornerShape(16.dp))
+                .padding(20.dp),
+            horizontalAlignment = Alignment.CenterHorizontally

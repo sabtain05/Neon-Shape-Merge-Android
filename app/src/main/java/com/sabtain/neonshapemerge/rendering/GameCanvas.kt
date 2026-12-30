@@ -130,3 +130,6 @@ fun GameCanvas(
                     if (engine.phase == GamePhase.PLAYING && engine.dropTimer <= 0f) {
                         drawNeonOrb(
                             center = Offset(engine.hoverX, GameConstants.SPAWN_OFFSET_Y),
+                            radius = GameConstants.LevelRadii[engine.currentLevel],
+                            level = engine.currentLevel,
+                            angleRad = engine.elapsedTime * 0.8f,

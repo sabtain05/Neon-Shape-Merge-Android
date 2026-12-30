@@ -61,3 +61,6 @@ data class MergeEvent(
     val v2y: Float
 )
 
+data class LeaderboardEntry(
+    val id: String,
+    val name: String,

@@ -94,3 +94,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     fun doHoldSwap() {
         if (phase != GamePhase.PLAYING) return
         callbacks.onSwap?.invoke()
+        if (holdLevel < 0) {
+            holdLevel = currentLevel
+            advanceQueue()

@@ -151,3 +151,6 @@ class NetworkService(private val storage: StorageService) {
                     readTimeout = 8000
                     setRequestProperty("Content-Type", "application/json")
                     if (body != null) {
+                        doOutput = true
+                        OutputStreamWriter(outputStream, Charsets.UTF_8).use { it.write(body) }
+                    }

@@ -133,3 +133,6 @@ fun EvolutionRingBar(maxTierReached: Int, elapsedTime: Float) {
 
 @Composable
 fun NetworkPanel(
+    isDailyMode: Boolean,
+    totalPlayers: Int,
+    playerId: String,

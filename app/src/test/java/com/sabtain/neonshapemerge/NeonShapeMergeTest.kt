@@ -28,3 +28,6 @@ class NeonShapeMergeTest {
         val r = GameConstants.LevelRadii[0]
         engine.orbs.add(Orb(300f, 600f, level = 0, radius = r, mass = r * r, armed = true, scaleAnim = 1f))
         engine.orbs.add(Orb(310f, 600f, level = 0, radius = r, mass = r * r, armed = true, scaleAnim = 1f))
+        engine.stepPhysics(GameConstants.FIXED_DT)
+        assertEquals(1, engine.orbs.size)
+        assertEquals(1, engine.orbs.first().level)

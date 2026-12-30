@@ -85,3 +85,6 @@ class AudioHapticService(
                             .build()
                     )
                     .setAudioFormat(
+                        AudioFormat.Builder()
+                            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+                            .setSampleRate(sampleRate)

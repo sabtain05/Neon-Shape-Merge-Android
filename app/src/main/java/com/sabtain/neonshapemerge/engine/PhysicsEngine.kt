@@ -187,3 +187,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (phase != GamePhase.PLAYING) return
 
         if (screenShake > 0f) screenShake = max(0f, screenShake - cdt * 55f)
+        if (comboTimer > 0f) {
+            comboTimer -= cdt
+            if (comboTimer <= 0f) combo = 0

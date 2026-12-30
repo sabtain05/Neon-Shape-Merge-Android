@@ -25,3 +25,6 @@ class EngineCallbacks(
 )
 
 class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
+    var phase: GamePhase = GamePhase.TITLE
+    var isDailyMode: Boolean = false
+    var activeDaySeed: Int = utcDateSeed()

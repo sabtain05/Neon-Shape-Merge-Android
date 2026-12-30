@@ -22,3 +22,6 @@ class NeonShapeMergeTest {
     }
 
     @Test
+    fun physicsEngineMergesIdenticalOrbs() {
+        val engine = PhysicsEngine()
+        engine.reset()

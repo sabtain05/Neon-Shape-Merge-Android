@@ -55,3 +55,6 @@ class NeonShapeMergeTest {
         engine.reset()
         engine.currentLevel = 2
         engine.nextLevel = 4
+        engine.doHoldSwap()
+        assertEquals(2, engine.holdLevel)
+        assertEquals(4, engine.currentLevel)

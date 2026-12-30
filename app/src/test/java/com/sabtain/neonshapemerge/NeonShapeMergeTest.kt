@@ -85,3 +85,6 @@ class NeonShapeMergeTest {
 
     @Test
     fun leaderboardParsesAndSorts() {
+        val json = JSONObject()
+            .put("a", JSONObject().put("name", "PlayerA").put("score", 1200))
+            .put("b", JSONObject().put("name", "Sabtain05").put("score", 18420))

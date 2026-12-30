@@ -436,3 +436,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         for (entry in parts[12].split(";")) {
             if (entry.isEmpty()) continue
             val f = entry.split(",")
+            if (f.size != 8) continue
+            val rx = f[0].toFloatOrNull() ?: continue
+            val ry = f[1].toFloatOrNull() ?: continue

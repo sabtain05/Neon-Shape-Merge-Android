@@ -64,3 +64,6 @@ class NeonShapeMergeTest {
         assertEquals(2, engine.currentLevel)
         assertEquals(4, engine.nextLevel)
         assertEquals(third, engine.queuedAfterNext)
+    }
+
+    @Test

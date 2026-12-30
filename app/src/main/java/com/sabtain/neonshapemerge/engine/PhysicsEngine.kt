@@ -238,3 +238,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             p.x += p.vx * dt; p.y += p.vy * dt
             p.life -= dt
         }
+        particles.removeAll { it.life <= 0f }
+
+        for (sw in shockwaves) {

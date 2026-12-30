@@ -76,3 +76,6 @@ fun TopHudBar(
             }
             Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 PillButton("RESTART", Color(0xFFFF6E6E), onRestart)
+                PillButton("NAME", Color.White, onOpenName)
+            }
+        }

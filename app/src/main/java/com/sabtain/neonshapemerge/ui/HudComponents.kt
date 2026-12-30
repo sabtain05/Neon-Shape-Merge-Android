@@ -193,3 +193,6 @@ fun NameModalDialog(
     text: String,
     isEdit: Boolean,
     onTextChange: (String) -> Unit,
+    onSave: () -> Unit,
+    onSecondary: () -> Unit
+) {

@@ -52,3 +52,6 @@ class NeonShapeMergeTest {
     @Test
     fun holdSwapPreservesQueue() {
         val engine = PhysicsEngine()
+        engine.reset()
+        engine.currentLevel = 2
+        engine.nextLevel = 4

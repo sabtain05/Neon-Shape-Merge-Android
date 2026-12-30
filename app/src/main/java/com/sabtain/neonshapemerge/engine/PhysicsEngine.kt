@@ -115,3 +115,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         floatingTexts.clear()
         score = 0
         combo = 0
+        comboTimer = 0f
+        dangerGlow = 0f
+        dropTimer = 0.15f

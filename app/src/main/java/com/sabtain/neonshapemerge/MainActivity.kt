@@ -70,3 +70,6 @@ fun GameScreen() {
     val storage = remember { StorageService(context) }
     val audio = remember { AudioHapticService(context, storage, scope) }
     val network = remember { NetworkService(storage) }
+    val engine = remember { PhysicsEngine() }
+
+    var frameTick by remember { mutableLongStateOf(0L) }

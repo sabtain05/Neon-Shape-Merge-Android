@@ -232,3 +232,6 @@ fun GameScreen() {
                     modifier = Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.78f)).clickable { engine.reset(); frameTick++ },
                     contentAlignment = Alignment.Center
                 ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("NEON SHAPE-MERGE", color = GameConstants.NeonCyan, fontSize = 28.sp, fontWeight = FontWeight.Black, textAlign = TextAlign.Center)
+                        Spacer(modifier = Modifier.height(14.dp))

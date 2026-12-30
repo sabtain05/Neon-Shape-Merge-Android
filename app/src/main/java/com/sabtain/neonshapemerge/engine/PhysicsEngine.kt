@@ -460,3 +460,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         queuedAfterNext = (parts[5].toIntOrNull() ?: -1).let { if (it in -1..4) it else -1 }
         maxTierReached = (parts[6].toIntOrNull() ?: 0).coerceIn(0, 9)
         for (i in 0 until 4) rng.state[i] = parts[7 + i].toUIntOrNull() ?: 0u
+        phase = GamePhase.PLAYING
+        return true
+    }

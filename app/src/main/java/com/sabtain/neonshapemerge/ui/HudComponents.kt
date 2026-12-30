@@ -139,3 +139,6 @@ fun NetworkPanel(
     board: List<LeaderboardEntry>,
     ticker: List<String>
 ) {
+    val modeCol = if (isDailyMode) GameConstants.NeonGold else GameConstants.NeonCyan
+    Column(
+        modifier = Modifier

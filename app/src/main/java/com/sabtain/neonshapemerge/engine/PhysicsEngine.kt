@@ -427,3 +427,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     fun deserializeBoard(raw: String): Boolean {
         val parts = raw.split("|")
         if (parts.size < 13) return false
+        val savedDay = parts[0].toIntOrNull() ?: 0
+        if (isDailyMode && savedDay != activeDaySeed) return false
+        val savedCount = parts[11].toIntOrNull() ?: 0

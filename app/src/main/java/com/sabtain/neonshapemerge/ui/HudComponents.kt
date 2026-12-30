@@ -67,3 +67,6 @@ fun TopHudBar(
                 rival.isRankOne -> Text("RANK #1 IN ARENA!", color = GameConstants.NeonCyan, fontSize = 10.sp, fontWeight = FontWeight.Bold)
                 else -> Spacer(modifier = Modifier.height(13.dp))
             }
+        }
+
+        Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {

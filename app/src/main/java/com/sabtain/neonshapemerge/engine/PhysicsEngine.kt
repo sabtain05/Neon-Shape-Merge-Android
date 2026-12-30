@@ -418,3 +418,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         sb.append("$queuedAfterNext|$maxTierReached|")
         sb.append("${rng.state[0]}|${rng.state[1]}|${rng.state[2]}|${rng.state[3]}|${orbs.size}|")
         for (c in orbs) {
+            if (c.dead) continue
+            sb.append("${c.x},${c.y},${c.vx},${c.vy},${c.level},${c.angle},${c.angVel},${if (c.armed) 1 else 0};")
+        }

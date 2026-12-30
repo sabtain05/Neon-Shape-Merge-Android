@@ -130,3 +130,6 @@ fun GameScreen() {
                 saveScores()
                 scope.launch { network.submitScore(daily, sc) }
             },
+            onHighTierMerge = { tier -> scope.launch { network.pushMergeTicker(tier) } },
+            onBoardChanged = { saveBoard() }
+        )

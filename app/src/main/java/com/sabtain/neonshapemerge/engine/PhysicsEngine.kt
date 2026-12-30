@@ -178,3 +178,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             callbacks.onHighScore?.invoke(isDailyMode, score)
         } else if (score > 0) {
             callbacks.onHighScore?.invoke(isDailyMode, score)
+        }
+    }
+

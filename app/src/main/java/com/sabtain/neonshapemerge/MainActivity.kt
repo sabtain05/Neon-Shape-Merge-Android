@@ -217,3 +217,6 @@ fun GameScreen() {
                             if (!change.pressed) {
                                 if (engine.phase == GamePhase.PLAYING && !showNameModal) {
                                     engine.dropCurrentOrb()
+                                }
+                                break
+                            }

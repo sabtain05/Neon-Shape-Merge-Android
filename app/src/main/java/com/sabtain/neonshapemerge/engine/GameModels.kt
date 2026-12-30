@@ -37,3 +37,6 @@ data class Shockwave(
     val y: Float,
     var radius: Float,
     val maxRadius: Float,
+    val color: Color,
+    var life: Float,
+    val maxLife: Float

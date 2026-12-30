@@ -100,3 +100,6 @@ private fun PillButton(label: String, color: Color, onClick: () -> Unit) {
         Text(label, color = color, fontSize = 9.5.sp, fontWeight = FontWeight.ExtraBold)
     }
 }
+
+@Composable
+private fun SlotBox(label: String, borderCol: Color, orbLevel: Int, angle: Float, onClick: (() -> Unit)?) {

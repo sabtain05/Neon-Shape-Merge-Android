@@ -313,3 +313,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     if (b.dead) continue
                     val dx = b.x - a.x
                     val dy = b.y - a.y
+                    val dist2 = dx * dx + dy * dy
+                    val rSum = a.radius + b.radius
+                    if (dist2 < rSum * rSum) {

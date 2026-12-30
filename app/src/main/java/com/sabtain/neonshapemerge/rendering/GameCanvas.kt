@@ -187,3 +187,6 @@ fun MiniOrb(level: Int, radiusDp: Float, alpha: Float = 1f, angleRad: Float = 0f
     val dim = (radiusDp * 2.6f).dp
     Canvas(modifier = Modifier.size(dim)) {
         drawNeonOrb(
+            center = Offset(size.width * 0.5f, size.height * 0.5f),
+            radius = radiusDp.dp.toPx(),
+            level = level,

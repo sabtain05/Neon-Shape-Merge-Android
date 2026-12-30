@@ -19,3 +19,6 @@ class NetworkService(private val storage: StorageService) {
     var totalPlayers: Int = 0
     var classicBoard: List<LeaderboardEntry> = emptyList()
     var dailyBoard: List<LeaderboardEntry> = emptyList()
+    var ticker: List<String> = emptyList()
+
+    private var bestSubmittedClassic = 0

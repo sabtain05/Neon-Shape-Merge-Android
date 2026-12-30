@@ -103,3 +103,6 @@ private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
         }
         2 -> drawPath(polygonPath(r * 0.38f, 3), color = col, style = stroke)
         3 -> drawPath(polygonPath(r * 0.40f, 4), color = col, style = stroke)
+        4 -> drawPath(polygonPath(r * 0.42f, 5), color = col, style = stroke)
+        5 -> drawPath(polygonPath(r * 0.44f, 6), color = col, style = stroke)
+        6 -> drawPath(starPath(r * 0.48f, r * 0.24f, 4), color = col, style = stroke)

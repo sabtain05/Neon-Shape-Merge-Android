@@ -247,3 +247,6 @@ fun GameScreen() {
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text("GAME OVER", color = GameConstants.DangerRed, fontSize = 34.sp, fontWeight = FontWeight.Black)
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Text(if (engine.isDailyMode) "DAILY FINAL SCORE" else "FINAL SCORE", color = Color.White.copy(alpha = 0.7f), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                        Text("${engine.score}", color = GameConstants.NeonCyan, fontSize = 34.sp, fontWeight = FontWeight.Black)

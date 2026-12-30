@@ -112,3 +112,6 @@ fun GameCanvas(
                         var ly = GameConstants.SPAWN_OFFSET_Y + r
                         while (ly < ghostY - r) {
                             drawLine(
+                                color = curCol.copy(alpha = 0.38f),
+                                start = Offset(engine.hoverX, ly),
+                                end = Offset(engine.hoverX, min(ly + 9f, ghostY - r)),

@@ -148,3 +148,6 @@ fun NetworkPanel(
             .padding(horizontal = 12.dp, vertical = 7.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
+        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Column(modifier = Modifier.weight(5f)) {
+                Text("GLOBAL NETWORK", color = GameConstants.NeonCyan, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)

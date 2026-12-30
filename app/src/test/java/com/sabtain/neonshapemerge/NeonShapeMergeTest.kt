@@ -7,3 +7,6 @@ import com.sabtain.neonshapemerge.engine.PhysicsEngine
 import com.sabtain.neonshapemerge.engine.Xoshiro128
 import com.sabtain.neonshapemerge.services.NetworkService
 import org.json.JSONObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test

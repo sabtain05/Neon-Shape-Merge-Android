@@ -13,3 +13,6 @@ import kotlin.math.sqrt
 import kotlin.random.Random
 
 class EngineCallbacks(
+    val onDrop: ((Int) -> Unit)? = null,
+    val onSwap: (() -> Unit)? = null,
+    val onCollision: ((Float, Int) -> Unit)? = null,

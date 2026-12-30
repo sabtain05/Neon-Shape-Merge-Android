@@ -58,3 +58,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         seedForMode()
         currentLevel = rng.nextInt(0, 4)
         nextLevel = rng.nextInt(0, 4)
+    }
+
+    var activeHighScore: Int

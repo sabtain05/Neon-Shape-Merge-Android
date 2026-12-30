@@ -34,3 +34,6 @@ import kotlin.random.Random
 @Composable
 fun GameCanvas(
     engine: PhysicsEngine,
+    frameTick: Long,
+    modifier: Modifier = Modifier
+) {

@@ -79,3 +79,6 @@ fun GameScreen() {
     var nameInput by remember { mutableStateOf("") }
     var canvasSize by remember { mutableStateOf(IntSize.Zero) }
 
+    fun boardKey(daily: Boolean) = if (daily) "neon_board_daily" else "neon_board_classic"
+
+    fun loadScores() {

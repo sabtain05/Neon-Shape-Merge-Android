@@ -187,3 +187,6 @@ class NetworkService(private val storage: StorageService) {
                 val item = obj.optJSONObject(keys.next()) ?: continue
                 val text = item.optString("text", "").take(44)
                 val time = item.optLong("time", 0L)
+                if (text.isNotEmpty()) list.add(time to text)
+            }
+            return list.sortedByDescending { it.first }.take(5).map { it.second }

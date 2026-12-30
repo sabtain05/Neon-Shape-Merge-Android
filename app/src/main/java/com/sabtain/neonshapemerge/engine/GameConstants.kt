@@ -34,3 +34,6 @@ object GameConstants {
         Color(0xFFFFD700),
         Color(0xFFFFFFFF)
     )
+
+    val LevelRadii = floatArrayOf(
+        16f, 21f, 27f, 35f, 46f, 60f, 78f, 101f, 131f, 170f

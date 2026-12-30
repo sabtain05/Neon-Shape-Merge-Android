@@ -25,3 +25,6 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.unit.dp
 import com.sabtain.neonshapemerge.engine.GameConstants
 import com.sabtain.neonshapemerge.engine.GamePhase
+import com.sabtain.neonshapemerge.engine.PhysicsEngine
+import kotlin.math.max
+import kotlin.math.min

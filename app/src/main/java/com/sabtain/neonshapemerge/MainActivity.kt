@@ -160,3 +160,6 @@ fun GameScreen() {
                 lastNs = nowNs
             }
         }
+    }
+
+    Column(

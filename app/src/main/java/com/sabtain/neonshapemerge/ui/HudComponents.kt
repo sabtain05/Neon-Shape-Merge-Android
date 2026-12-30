@@ -160,3 +160,6 @@ fun NetworkPanel(
                     ticker.take(3).forEach { line ->
                         Text(line, color = Color.White.copy(alpha = 0.82f), fontSize = 10.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
+                }
+            }
+

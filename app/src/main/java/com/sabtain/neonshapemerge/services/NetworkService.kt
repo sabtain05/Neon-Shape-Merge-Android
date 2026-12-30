@@ -181,3 +181,6 @@ class NetworkService(private val storage: StorageService) {
         }
 
         fun parseTickerJson(obj: JSONObject): List<String> {
+            val list = mutableListOf<Pair<Long, String>>()
+            val keys = obj.keys()
+            while (keys.hasNext()) {

@@ -433,3 +433,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (savedCount <= 0 || savedCount > 120) return false
 
         val loaded = mutableListOf<Orb>()
+        for (entry in parts[12].split(";")) {
+            if (entry.isEmpty()) continue
+            val f = entry.split(",")

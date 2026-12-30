@@ -331,3 +331,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                         b.x += nx * overlap * (a.mass / totalM)
                         b.y += ny * overlap * (a.mass / totalM)
 
+                        val relVx = b.vx - a.vx; val relVy = b.vy - a.vy
+                        val vn = relVx * nx + relVy * ny
+                        if (vn < 0f) {

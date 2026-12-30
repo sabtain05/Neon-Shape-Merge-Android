@@ -139,3 +139,6 @@ fun GameScreen() {
 
         val hasName = network.initProfile()
         if (!hasName) {
+            nameInput = ""
+            nameModalIsEdit = false
+            showNameModal = true

@@ -28,3 +28,6 @@ class AudioHapticService(
     var isMuted: Boolean = storage.getBool("neon_muted", false)
         private set
 
+    private val sampleRate = 22050
+    private val scale = doubleArrayOf(523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66, 1318.51, 1567.98)
+    private var lastCollisionMs = 0L

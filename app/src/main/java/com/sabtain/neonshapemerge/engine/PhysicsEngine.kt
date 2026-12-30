@@ -451,3 +451,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             }
         }
         if (loaded.isEmpty()) return false
+
+        orbs.clear(); orbs.addAll(loaded)
+        score = max(0, parts[1].toIntOrNull() ?: 0)

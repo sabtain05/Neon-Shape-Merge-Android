@@ -16,3 +16,6 @@ import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.max
 import kotlin.math.sin
+
+fun DrawScope.drawNeonOrb(
+    center: Offset,

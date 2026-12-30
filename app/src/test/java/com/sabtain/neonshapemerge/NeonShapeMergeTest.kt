@@ -16,3 +16,6 @@ class NeonShapeMergeTest {
     fun xoshiro128IsDeterministic() {
         val a = Xoshiro128().apply { seed(20261230u xor 0x51A7F3C1u) }
         val b = Xoshiro128().apply { seed(20261230u xor 0x51A7F3C1u) }
+        repeat(20) {
+            assertEquals(a.nextInt(0, 4), b.nextInt(0, 4))
+        }

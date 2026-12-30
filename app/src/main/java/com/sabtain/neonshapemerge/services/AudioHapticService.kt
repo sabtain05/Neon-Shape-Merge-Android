@@ -154,3 +154,6 @@ class AudioHapticService(
         vibrate(80, 200)
         val notes = doubleArrayOf(440.0, 392.0, 329.63, 220.0)
         notes.forEachIndexed { i, n ->
+            playTone(true, n, n * 0.96, 0.22, 0.32f, i * 110L)
+        }
+    }

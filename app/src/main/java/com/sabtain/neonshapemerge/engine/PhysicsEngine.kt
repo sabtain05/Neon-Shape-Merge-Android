@@ -145,3 +145,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             )
         )
         if (currentLevel > maxTierReached) maxTierReached = currentLevel
+        callbacks.onDrop?.invoke(currentLevel)
+        dropTimer = GameConstants.DROP_COOLDOWN
+        advanceQueue()

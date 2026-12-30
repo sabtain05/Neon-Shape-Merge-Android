@@ -241,3 +241,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         particles.removeAll { it.life <= 0f }
 
         for (sw in shockwaves) {
+            sw.life -= dt
+            val prog = 1f - (sw.life / sw.maxLife).coerceIn(0f, 1f)
+            sw.radius = 14f + (sw.maxRadius - 14f) * (1f - (1f - prog).pow(2.5f))

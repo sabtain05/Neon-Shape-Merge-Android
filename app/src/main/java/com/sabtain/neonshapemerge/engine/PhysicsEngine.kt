@@ -319,3 +319,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                         val dist = max(0.1f, sqrt(dist2))
                         a.armed = true; b.armed = true
                         if (a.level == b.level) {
+                            a.dead = true; b.dead = true
+                            merges.add(MergeEvent((a.x + b.x) * 0.5f, (a.y + b.y) * 0.5f, a.level + 1, a.vx, a.vy, b.vx, b.vy))
+                            continue

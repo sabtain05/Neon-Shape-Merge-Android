@@ -454,3 +454,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
         orbs.clear(); orbs.addAll(loaded)
         score = max(0, parts[1].toIntOrNull() ?: 0)
+        currentLevel = (parts[2].toIntOrNull() ?: 0).coerceIn(0, 4)
+        nextLevel = (parts[3].toIntOrNull() ?: 0).coerceIn(0, 4)
+        holdLevel = (parts[4].toIntOrNull() ?: -1).let { if (it in -1..4) it else -1 }

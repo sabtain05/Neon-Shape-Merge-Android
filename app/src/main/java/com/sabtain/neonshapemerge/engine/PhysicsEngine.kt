@@ -295,3 +295,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     val imp = abs(c.vy)
                     c.y = GameConstants.BOX_HEIGHT - c.radius
                     c.vy *= -GameConstants.RESTITUTION
+                    c.vx *= GameConstants.FRICTION
+                    c.armed = true
+                    c.angVel += (c.vx / max(c.radius, 12f) - c.angVel) * 0.15f

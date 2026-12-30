@@ -103,3 +103,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             queuedAfterNext = nextLevel
             nextLevel = currentLevel
             currentLevel = retrieved
+            setAimX(hoverX)
+        }
+        callbacks.onBoardChanged?.invoke()

@@ -130,3 +130,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         nextLevel = rng.nextInt(0, 4)
         hoverX = GameConstants.BOX_WIDTH * 0.5f
         callbacks.onBoardChanged?.invoke()
+    }
+
+    fun dropCurrentOrb(): Boolean {

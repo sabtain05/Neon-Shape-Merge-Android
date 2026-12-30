@@ -49,3 +49,6 @@ import com.sabtain.neonshapemerge.ui.EvolutionRingBar
 import com.sabtain.neonshapemerge.ui.NameModalDialog
 import com.sabtain.neonshapemerge.ui.NetworkPanel
 import com.sabtain.neonshapemerge.ui.TopHudBar
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch

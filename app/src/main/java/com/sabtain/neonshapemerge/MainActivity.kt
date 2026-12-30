@@ -187,3 +187,6 @@ fun GameScreen() {
             onOpenName = {
                 nameInput = network.username
                 nameModalIsEdit = true
+                showNameModal = true
+            },
+            onHoldSwap = {

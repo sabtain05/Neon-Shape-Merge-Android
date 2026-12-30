@@ -439,3 +439,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             if (f.size != 8) continue
             val rx = f[0].toFloatOrNull() ?: continue
             val ry = f[1].toFloatOrNull() ?: continue
+            val vx = f[2].toFloatOrNull() ?: continue
+            val vy = f[3].toFloatOrNull() ?: continue
+            val lvl = f[4].toIntOrNull() ?: continue

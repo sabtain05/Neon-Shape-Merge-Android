@@ -130,3 +130,6 @@ class AudioHapticService(
 
     fun playMerge(level: Int, combo: Int) {
         if (isMuted) return
+        vibrate(if (level >= 5 || combo >= 3) 34 else 22, if (level >= 5 || combo >= 3) 180 else 120)
+        val idx = (combo - 1).coerceIn(0, scale.lastIndex)
+        val pitch = scale[idx] * (1.0 - min(level, 9) * 0.025)

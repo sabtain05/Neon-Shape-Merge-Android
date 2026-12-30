@@ -49,3 +49,6 @@ fun GameCanvas(
             scale(scale, scale, pivot = Offset.Zero) {
                 val boxPath = Path().apply {
                     addRoundRect(RoundRect(Rect(0f, 0f, GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT), CornerRadius(14f, 14f)))
+                }
+                clipPath(boxPath) {
+                    drawRect(

@@ -310,3 +310,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 if (a.dead) continue
                 for (j in i + 1 until orbs.size) {
                     val b = orbs[j]
+                    if (b.dead) continue
+                    val dx = b.x - a.x
+                    val dy = b.y - a.y

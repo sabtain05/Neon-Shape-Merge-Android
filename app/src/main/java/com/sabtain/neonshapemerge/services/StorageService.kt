@@ -25,3 +25,6 @@ class StorageService(context: Context) {
         prefs.edit().putBoolean(key, value).apply()
     }
 
+    fun remove(key: String) {
+        prefs.edit().remove(key).apply()
+    }

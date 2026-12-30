@@ -79,3 +79,6 @@ fun TopHudBar(
                 PillButton("NAME", Color.White, onOpenName)
             }
         }
+
+        Spacer(modifier = Modifier.width(6.dp))
+        SlotBox(if (holdLevel >= 0) "USE" else "HOLD", if (holdLevel >= 0) GameConstants.NeonGold else GameConstants.NeonCyan, holdLevel, elapsedTime * 0.5f, onHoldSwap)

@@ -70,3 +70,5 @@ data class LeaderboardEntry(
 data class RivalInfo(
     val name: String? = null,
     val pointsNeeded: Int = 0,
+    val isRankOne: Boolean = false
+)

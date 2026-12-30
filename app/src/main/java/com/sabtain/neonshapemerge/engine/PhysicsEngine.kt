@@ -166,3 +166,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         }
         return bestY.coerceIn(GameConstants.SPAWN_OFFSET_Y, GameConstants.BOX_HEIGHT - r)
     }
+
+    fun triggerGameOver() {
+        if (phase == GamePhase.GAME_OVER) return

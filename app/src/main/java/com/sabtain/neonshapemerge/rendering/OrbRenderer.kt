@@ -82,3 +82,6 @@ fun DrawScope.drawNeonOrb(
 
             if (flash > 0.01f) {
                 drawCircle(
+                    color = Color.White.copy(alpha = (flash.coerceIn(0f, 1f) * alpha)),
+                    radius = sr,
+                    center = Offset.Zero

@@ -154,3 +154,6 @@ fun GameCanvas(
                         val tail = Offset(p.x - p.vx * 0.025f, p.y - p.vy * 0.025f)
                         drawLine(p.color.copy(alpha = a * 0.6f), pos, tail, strokeWidth = max(1f, p.radius * a * 0.9f), cap = StrokeCap.Round, blendMode = BlendMode.Plus)
                         drawCircle(Color.White.copy(alpha = a * 0.72f), radius = p.radius * a, center = pos, blendMode = BlendMode.Plus)
+                        drawCircle(p.color.copy(alpha = a * 0.55f), radius = p.radius * a * 1.4f, center = pos, blendMode = BlendMode.Plus)
+                    }
+

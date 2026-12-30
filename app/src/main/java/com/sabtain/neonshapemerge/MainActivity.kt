@@ -175,3 +175,6 @@ fun GameScreen() {
             isDailyMode = engine.isDailyMode,
             isMuted = isMuted,
             holdLevel = engine.holdLevel,
+            nextLevel = engine.nextLevel,
+            elapsedTime = engine.elapsedTime,
+            onToggleMode = { switchMode() },

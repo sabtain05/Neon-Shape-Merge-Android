@@ -76,3 +76,6 @@ fun DrawScope.drawNeonOrb(
             drawCircle(
                 color = Color.White.copy(alpha = 0.75f * alpha),
                 radius = sr - rimWidth * 0.4f,
+                center = Offset.Zero,
+                style = Stroke(width = rimWidth)
+            )

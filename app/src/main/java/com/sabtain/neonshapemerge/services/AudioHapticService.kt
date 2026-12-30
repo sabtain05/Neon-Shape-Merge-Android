@@ -127,3 +127,6 @@ class AudioHapticService(
         val base = max(180.0, 760.0 - level * 54.0) * (0.94 + Random.nextDouble() * 0.12)
         playTone(false, base, base * 0.88, 0.06, 0.10f + norm * 0.28f)
     }
+
+    fun playMerge(level: Int, combo: Int) {
+        if (isMuted) return

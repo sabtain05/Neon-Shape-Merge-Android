@@ -334,3 +334,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                         val relVx = b.vx - a.vx; val relVy = b.vy - a.vy
                         val vn = relVx * nx + relVy * ny
                         if (vn < 0f) {
+                            val jImp = -(1f + GameConstants.RESTITUTION) * vn / ((1f / a.mass) + (1f / b.mass))
+                            a.vx -= (nx * jImp) / a.mass; a.vy -= (ny * jImp) / a.mass
+                            b.vx += (nx * jImp) / b.mass; b.vy += (ny * jImp) / b.mass

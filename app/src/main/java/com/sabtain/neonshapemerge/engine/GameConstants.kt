@@ -22,3 +22,6 @@ object GameConstants {
     val NeonGold = Color(0xFFFFD700)
     val DangerRed = Color(0xFFFF1E38)
 
+    val LevelColors = listOf(
+        Color(0xFF00FFFF),
+        Color(0xFFFF00FF),

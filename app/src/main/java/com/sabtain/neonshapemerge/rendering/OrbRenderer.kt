@@ -73,3 +73,6 @@ fun DrawScope.drawNeonOrb(
             }
 
             val rimWidth = max(1.4f, sr * 0.075f)
+            drawCircle(
+                color = Color.White.copy(alpha = 0.75f * alpha),
+                radius = sr - rimWidth * 0.4f,

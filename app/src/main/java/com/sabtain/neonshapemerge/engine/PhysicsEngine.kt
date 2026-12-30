@@ -193,3 +193,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         }
         if (dropTimer > 0f) dropTimer = max(0f, dropTimer - cdt)
 
+        if (hitstopTimer > 0f) {
+            hitstopTimer -= cdt
+        } else {

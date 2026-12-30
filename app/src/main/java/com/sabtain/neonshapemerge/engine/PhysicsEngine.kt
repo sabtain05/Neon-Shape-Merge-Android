@@ -208,3 +208,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         for (orb in orbs) {
             if (orb.scaleAnim < 1f) orb.scaleAnim = min(1f, orb.scaleAnim + cdt * 6.5f)
             orb.squash = if (orb.squash > 0.001f) orb.squash * exp(-12f * cdt) else 0f
+            orb.flash = if (orb.flash > 0.001f) orb.flash * exp(-9f * cdt) else 0f
+            if (!orb.dead) {
+                if (!orb.armed && orb.y - orb.radius > GameConstants.DANGER_OFFSET_Y + 4f) {

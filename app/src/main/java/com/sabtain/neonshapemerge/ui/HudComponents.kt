@@ -220,3 +220,6 @@ fun NameModalDialog(
             Spacer(modifier = Modifier.height(14.dp))
             Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 OutlinedButton(onClick = onSecondary) { Text(if (isEdit) "CANCEL" else "GUEST", color = Color.White) }
+                Button(
+                    onClick = onSave,
+                    colors = ButtonDefaults.buttonColors(containerColor = GameConstants.NeonCyan, contentColor = Color(0xFF06101F)),

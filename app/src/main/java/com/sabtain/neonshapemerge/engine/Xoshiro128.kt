@@ -19,3 +19,6 @@ class Xoshiro128 {
     fun seed(seedValue: UInt) {
         val box = uintArrayOf(seedValue)
         for (i in 0 until 4) {
+            state[i] = splitMix32(box)
+        }
+    }

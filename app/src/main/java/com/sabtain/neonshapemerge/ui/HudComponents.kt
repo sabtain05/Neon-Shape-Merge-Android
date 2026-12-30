@@ -49,3 +49,6 @@ fun TopHudBar(
     onToggleMute: () -> Unit,
     onRestart: () -> Unit,
     onOpenName: () -> Unit,
+    onHoldSwap: () -> Unit
+) {
+    val modeCol = if (isDailyMode) GameConstants.NeonGold else GameConstants.NeonCyan

@@ -262,3 +262,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
         repeat(GameConstants.SUBSTEPS) {
             for (c in orbs) {
+                if (c.dead) continue
+                c.vy += GameConstants.GRAVITY * sdt
+                c.x += c.vx * sdt

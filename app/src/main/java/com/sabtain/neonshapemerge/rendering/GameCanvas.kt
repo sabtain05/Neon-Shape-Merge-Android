@@ -169,3 +169,6 @@ fun GameCanvas(
                         drawContext.canvas.nativeCanvas.drawText(t.text, t.x, t.y, textPaint)
                     }
                 }
+
+                val borderCol = if (engine.isDailyMode) GameConstants.NeonGold else GameConstants.NeonCyan
+                drawRoundRect(

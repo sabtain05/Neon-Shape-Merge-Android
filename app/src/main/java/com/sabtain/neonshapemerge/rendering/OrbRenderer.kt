@@ -31,3 +31,6 @@ fun DrawScope.drawNeonOrb(
     if (sr < 1f || alpha <= 0.01f) return
     val baseCol = GameConstants.LevelColors[level.coerceIn(0, 9)]
     val sqX = 1f + squash
+    val sqY = 1f - squash * 0.75f
+
+    translate(center.x, center.y) {

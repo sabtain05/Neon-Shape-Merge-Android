@@ -112,3 +112,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         orbs.clear()
         particles.clear()
         shockwaves.clear()
+        floatingTexts.clear()
+        score = 0
+        combo = 0

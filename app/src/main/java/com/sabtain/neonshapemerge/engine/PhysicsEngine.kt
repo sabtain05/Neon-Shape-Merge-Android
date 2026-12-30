@@ -196,3 +196,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (hitstopTimer > 0f) {
             hitstopTimer -= cdt
         } else {
+            accumulator += cdt
+            while (accumulator >= GameConstants.FIXED_DT) {
+                stepPhysics(GameConstants.FIXED_DT)

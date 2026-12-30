@@ -205,3 +205,6 @@ fun NameModalDialog(
                 .border(1.2.dp, GameConstants.NeonCyan.copy(alpha = 0.55f), RoundedCornerShape(16.dp))
                 .padding(20.dp),
             horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Text("NEON NETWORK", color = GameConstants.NeonCyan, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
+            Spacer(modifier = Modifier.height(6.dp))

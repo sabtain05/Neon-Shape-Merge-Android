@@ -22,3 +22,6 @@ data class Orb(
 )
 
 data class Particle(
+    var x: Float,
+    var y: Float,
+    var vx: Float,

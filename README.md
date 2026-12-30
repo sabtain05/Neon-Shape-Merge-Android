@@ -23,4 +23,4 @@ A **100% native Android** game built purely in **Kotlin & Jetpack Compose** — 
 
 ---
 
-*A Sabtain Ali production*
+**A Sabtain Ali production**

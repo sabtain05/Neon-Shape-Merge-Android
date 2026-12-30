@@ -199,3 +199,6 @@ fun GameScreen() {
             modifier = Modifier
                 .weight(1f)
                 .fillMaxSize()
+                .padding(horizontal = 10.dp)
+                .onSizeChanged { canvasSize = it }
+                .pointerInput(Unit) {

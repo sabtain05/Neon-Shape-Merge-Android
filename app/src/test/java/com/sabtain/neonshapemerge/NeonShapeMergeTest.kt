@@ -34,3 +34,6 @@ class NeonShapeMergeTest {
         assertEquals(10, engine.score)
         assertEquals(1, engine.combo)
     }
+
+    @Test
+    fun supernovaTriggersOnTier9Merge() {

@@ -166,3 +166,6 @@ class NetworkService(private val storage: StorageService) {
             }
         }
 
+    companion object {
+        fun parseBoardJson(obj: JSONObject): List<LeaderboardEntry> {
+            val list = mutableListOf<LeaderboardEntry>()

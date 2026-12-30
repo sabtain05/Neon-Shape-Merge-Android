@@ -154,3 +154,6 @@ class NetworkService(private val storage: StorageService) {
                         doOutput = true
                         OutputStreamWriter(outputStream, Charsets.UTF_8).use { it.write(body) }
                     }
+                }
+                if (conn.responseCode in 200..299) {
+                    val text = conn.inputStream.bufferedReader().use { it.readText() }

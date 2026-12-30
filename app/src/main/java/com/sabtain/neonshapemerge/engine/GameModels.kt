@@ -34,3 +34,6 @@ data class Particle(
 
 data class Shockwave(
     val x: Float,
+    val y: Float,
+    var radius: Float,
+    val maxRadius: Float,

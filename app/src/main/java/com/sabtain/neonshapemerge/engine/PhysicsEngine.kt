@@ -160,3 +160,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             val rSum = r + orb.radius
             if (abs(dx) < rSum) {
                 val dy = sqrt(max(0f, rSum * rSum - dx * dx))
+                val candY = orb.y - dy
+                if (candY < bestY) bestY = candY
+            }

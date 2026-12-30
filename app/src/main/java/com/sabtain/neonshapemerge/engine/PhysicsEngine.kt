@@ -148,3 +148,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         callbacks.onDrop?.invoke(currentLevel)
         dropTimer = GameConstants.DROP_COOLDOWN
         advanceQueue()
+        callbacks.onBoardChanged?.invoke()
+        return true
+    }

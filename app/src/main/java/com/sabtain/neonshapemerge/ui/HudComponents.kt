@@ -130,3 +130,6 @@ fun EvolutionRingBar(maxTierReached: Int, elapsedTime: Float) {
         }
     }
 }
+
+@Composable
+fun NetworkPanel(

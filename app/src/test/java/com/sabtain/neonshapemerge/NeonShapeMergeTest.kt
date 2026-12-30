@@ -70,3 +70,6 @@ class NeonShapeMergeTest {
     fun boardSerializationRoundTrips() {
         val engine = PhysicsEngine()
         engine.reset()
+        engine.score = 1240
+        engine.holdLevel = 3
+        val r = GameConstants.LevelRadii[2]

@@ -199,3 +199,6 @@ fun NameModalDialog(
     Dialog(onDismissRequest = { if (isEdit) onSecondary() }) {
         Column(
             modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .background(Color(0xF50F162C))

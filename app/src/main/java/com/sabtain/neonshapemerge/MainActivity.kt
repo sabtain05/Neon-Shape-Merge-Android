@@ -277,3 +277,6 @@ fun GameScreen() {
                 val chosen = nameInput
                 scope.launch { network.registerProfile(chosen) }
             },
+            onSecondary = {
+                showNameModal = false
+                if (!nameModalIsEdit) scope.launch { network.registerProfile("") }

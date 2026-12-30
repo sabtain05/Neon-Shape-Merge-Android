@@ -172,3 +172,6 @@ fun NetworkPanel(
                         val isSelf = entry.id == playerId
                         val rowCol = when {
                             isSelf -> GameConstants.NeonCyan
+                            i == 0 -> GameConstants.NeonGold
+                            else -> Color.White.copy(alpha = 0.9f)
+                        }

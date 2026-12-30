@@ -88,3 +88,6 @@ fun GameCanvas(
                                 startY = 0f,
                                 endY = GameConstants.BOX_HEIGHT * 0.24f
                             ),
+                            size = Size(GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT * 0.24f)
+                        )
+                    }

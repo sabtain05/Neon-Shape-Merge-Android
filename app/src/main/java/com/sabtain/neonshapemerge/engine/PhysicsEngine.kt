@@ -361,3 +361,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 val pts = m.nextLevel * m.nextLevel * 10 * combo
                 score += pts
                 val mCol = GameConstants.LevelColors[min(m.nextLevel - 1, 9)]
+                spawnParticles(m.x, m.y, mCol, 18 + m.nextLevel * 3, 1f + m.nextLevel * 0.06f)
+                spawnShockwave(m.x, m.y, GameConstants.LevelRadii[min(m.nextLevel, 9)] * 2.5f + 40f, mCol, 0.42f + m.nextLevel * 0.03f)
+                floatingTexts.add(FloatingText(m.x, m.y, "+$pts${if (combo > 1) " (x$combo)" else ""}", mCol, 1f, 1f))

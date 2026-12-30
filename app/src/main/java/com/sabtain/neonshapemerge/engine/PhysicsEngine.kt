@@ -157,3 +157,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         for (orb in orbs) {
             if (orb.dead) continue
             val dx = x - orb.x
+            val rSum = r + orb.radius
+            if (abs(dx) < rSum) {
+                val dy = sqrt(max(0f, rSum * rSum - dx * dx))

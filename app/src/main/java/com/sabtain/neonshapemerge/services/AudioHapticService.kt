@@ -40,3 +40,6 @@ class AudioHapticService(
 
     fun toggleMute(): Boolean {
         isMuted = !isMuted
+        storage.setBool("neon_muted", isMuted)
+        return isMuted
+    }

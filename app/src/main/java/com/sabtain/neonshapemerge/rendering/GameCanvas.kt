@@ -136,3 +136,6 @@ fun GameCanvas(
                             flash = 0.08f
                         )
                     }
+
+                    for (sw in engine.shockwaves) {
+                        val a = (sw.life / sw.maxLife).coerceIn(0f, 1f)

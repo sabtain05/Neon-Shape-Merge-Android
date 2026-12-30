@@ -127,3 +127,6 @@ fun GameScreen() {
                 storage.remove(boardKey(engine.isDailyMode))
             },
             onHighScore = { daily, sc ->
+                saveScores()
+                scope.launch { network.submitScore(daily, sc) }
+            },

@@ -4,3 +4,6 @@ import androidx.compose.ui.graphics.Color
 
 object GameConstants {
     const val BOX_WIDTH = 600f
+    const val BOX_HEIGHT = 750f
+    const val DANGER_OFFSET_Y = 88f
+    const val SPAWN_OFFSET_Y = 26f

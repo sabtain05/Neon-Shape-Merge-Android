@@ -55,3 +55,6 @@ class AudioHapticService(
     private fun playTone(
         triangle: Boolean,
         freqStart: Double,
+        freqEnd: Double,
+        durationSec: Double,
+        gain: Float,

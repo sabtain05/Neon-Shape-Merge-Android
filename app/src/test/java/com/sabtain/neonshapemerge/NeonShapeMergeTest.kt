@@ -73,3 +73,6 @@ class NeonShapeMergeTest {
         engine.score = 1240
         engine.holdLevel = 3
         val r = GameConstants.LevelRadii[2]
+        engine.orbs.add(Orb(220f, 540f, 12f, -40f, 2, r, r * r, armed = true, scaleAnim = 1f))
+        val raw = engine.serializeBoard()
+        val restored = PhysicsEngine()

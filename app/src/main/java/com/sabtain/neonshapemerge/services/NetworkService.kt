@@ -67,3 +67,6 @@ class NetworkService(private val storage: StorageService) {
         fetchNetworkData()
     }
 
+    private suspend fun syncLeaderboardName(path: String) {
+        val raw = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}$path") ?: return
+        val obj = runCatching { JSONObject(raw) }.getOrNull() ?: return

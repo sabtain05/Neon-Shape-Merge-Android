@@ -190,3 +190,6 @@ fun NetworkPanel(
 
 @Composable
 fun NameModalDialog(
+    text: String,
+    isEdit: Boolean,
+    onTextChange: (String) -> Unit,

@@ -106,3 +106,6 @@ class AudioHapticService(
 
     fun playDrop(level: Int) {
         if (isMuted) return
+        vibrate(14, 60)
+        val f = 350.0 - level * 18.0
+        playTone(true, f, f * 0.46, 0.10, 0.32f)

@@ -34,3 +34,6 @@ fun DrawScope.drawNeonOrb(
     val sqY = 1f - squash * 0.75f
 
     translate(center.x, center.y) {
+        scale(sqX, sqY, pivot = Offset.Zero) {
+            drawCircle(
+                brush = Brush.radialGradient(

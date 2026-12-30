@@ -55,3 +55,6 @@ fun GameCanvas(
                         brush = Brush.radialGradient(
                             colors = listOf(Color(0xFF0A1024), Color(0xFF050814)),
                             center = Offset(GameConstants.BOX_WIDTH * 0.5f, GameConstants.BOX_HEIGHT * 0.5f),
+                            radius = GameConstants.BOX_HEIGHT * 0.7f
+                        ),
+                        size = Size(GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT)

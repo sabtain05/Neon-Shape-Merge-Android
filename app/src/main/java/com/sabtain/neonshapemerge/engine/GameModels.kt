@@ -55,3 +55,6 @@ data class MergeEvent(
     val x: Float,
     val y: Float,
     val nextLevel: Int,
+    val v1x: Float,
+    val v1y: Float,
+    val v2x: Float,

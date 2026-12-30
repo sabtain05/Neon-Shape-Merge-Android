@@ -112,3 +112,6 @@ class NetworkService(private val storage: StorageService) {
         val res = requestJson("PUT", "${GameConstants.FIREBASE_DB_URL}$path", body.toString())
         if (res != null) {
             if (isDaily) bestSubmittedDaily = max(bestSubmittedDaily, score)
+            else bestSubmittedClassic = max(bestSubmittedClassic, score)
+            fetchNetworkData()
+        }

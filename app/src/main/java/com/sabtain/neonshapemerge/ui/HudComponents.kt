@@ -97,3 +97,6 @@ private fun PillButton(label: String, color: Color, onClick: () -> Unit) {
             .clickable(onClick = onClick)
             .padding(horizontal = 7.dp, vertical = 4.dp)
     ) {
+        Text(label, color = color, fontSize = 9.5.sp, fontWeight = FontWeight.ExtraBold)
+    }
+}

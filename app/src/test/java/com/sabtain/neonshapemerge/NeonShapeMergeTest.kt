@@ -40,3 +40,6 @@ class NeonShapeMergeTest {
         var hit = false
         val engine = PhysicsEngine(EngineCallbacks(onSupernova = { hit = true }))
         engine.reset()
+        val r = GameConstants.LevelRadii[9]
+        engine.orbs.add(Orb(280f, 500f, level = 9, radius = r, mass = r * r, armed = true))
+        engine.orbs.add(Orb(320f, 500f, level = 9, radius = r, mass = r * r, armed = true))

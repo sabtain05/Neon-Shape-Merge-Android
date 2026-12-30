@@ -163,3 +163,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 val candY = orb.y - dy
                 if (candY < bestY) bestY = candY
             }
+        }
+        return bestY.coerceIn(GameConstants.SPAWN_OFFSET_Y, GameConstants.BOX_HEIGHT - r)
+    }

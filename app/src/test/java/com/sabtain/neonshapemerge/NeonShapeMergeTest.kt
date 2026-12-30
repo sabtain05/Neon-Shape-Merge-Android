@@ -82,3 +82,6 @@ class NeonShapeMergeTest {
         assertEquals(1, restored.orbs.size)
         assertEquals(2, restored.orbs.first().level)
     }
+
+    @Test
+    fun leaderboardParsesAndSorts() {

@@ -118,3 +118,6 @@ class AudioHapticService(
     }
 
     fun playCollision(speed: Float, level: Int) {
+        if (isMuted || speed < 85f) return
+        val now = System.currentTimeMillis()
+        if (now - lastCollisionMs < 55L) return

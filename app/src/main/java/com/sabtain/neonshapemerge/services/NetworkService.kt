@@ -76,3 +76,6 @@ class NetworkService(private val storage: StorageService) {
             requestJson("PUT", "${GameConstants.FIREBASE_DB_URL}$path", body.toString())
         }
     }
+
+    suspend fun fetchNetworkData() {
+        val dayKey = utcDateSeed().toString()

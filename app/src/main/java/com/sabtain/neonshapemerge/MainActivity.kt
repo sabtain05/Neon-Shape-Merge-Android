@@ -271,3 +271,6 @@ fun GameScreen() {
         NameModalDialog(
             text = nameInput,
             isEdit = nameModalIsEdit,
+            onTextChange = { nameInput = it },
+            onSave = {
+                showNameModal = false

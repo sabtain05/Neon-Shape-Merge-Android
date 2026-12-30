@@ -184,3 +184,6 @@ fun NetworkPanel(
             }
         }
         Spacer(modifier = Modifier.height(4.dp))
+        Text("A Sabtain Ali production", color = Color.White.copy(alpha = 0.42f), fontSize = 10.sp)
+    }
+}

@@ -133,3 +133,6 @@ private fun polygonPath(radius: Float, sides: Int): Path {
     return path
 }
 
+private fun starPath(outerR: Float, innerR: Float, points: Int): Path {
+    val path = Path()
+    val total = points * 2

@@ -58,3 +58,6 @@ fun GameCanvas(
                             radius = GameConstants.BOX_HEIGHT * 0.7f
                         ),
                         size = Size(GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT)
+                    )
+
+                    val gridColor = GameConstants.NeonCyan.copy(alpha = 0.08f)

@@ -181,3 +181,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         }
     }
 
+    fun update(dt: Float) {
+        val cdt = dt.coerceIn(0f, 0.1f)
+        elapsedTime += cdt

@@ -55,3 +55,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     private var accumulator = 0f
 
     init {
+        seedForMode()
+        currentLevel = rng.nextInt(0, 4)
+        nextLevel = rng.nextInt(0, 4)

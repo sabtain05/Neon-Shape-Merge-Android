@@ -175,3 +175,6 @@ fun GameCanvas(
                     color = borderCol.copy(alpha = 0.65f),
                     size = Size(GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT),
                     cornerRadius = CornerRadius(14f, 14f),
+                    style = Stroke(width = 3f)
+                )
+            }

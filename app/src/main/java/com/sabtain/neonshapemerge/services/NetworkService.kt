@@ -16,3 +16,6 @@ import kotlin.random.Random
 class NetworkService(private val storage: StorageService) {
     var playerId: String = ""
     var username: String = ""
+    var totalPlayers: Int = 0
+    var classicBoard: List<LeaderboardEntry> = emptyList()
+    var dailyBoard: List<LeaderboardEntry> = emptyList()

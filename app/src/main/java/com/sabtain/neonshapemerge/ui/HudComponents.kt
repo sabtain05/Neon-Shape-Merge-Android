@@ -136,3 +136,6 @@ fun NetworkPanel(
     isDailyMode: Boolean,
     totalPlayers: Int,
     playerId: String,
+    board: List<LeaderboardEntry>,
+    ticker: List<String>
+) {

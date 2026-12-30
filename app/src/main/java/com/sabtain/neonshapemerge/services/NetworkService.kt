@@ -31,3 +31,6 @@ class NetworkService(private val storage: StorageService) {
         val cleaned = raw.replace(Regex("[^a-zA-Z0-9 _-]"), "").trim()
         return if (cleaned.isNotEmpty()) cleaned.take(15) else "Guest_${Random.nextInt(100, 1000)}"
     }
+
+    fun getOrCreatePlayerId(): String {
+        val saved = storage.getString("neon_player_id")

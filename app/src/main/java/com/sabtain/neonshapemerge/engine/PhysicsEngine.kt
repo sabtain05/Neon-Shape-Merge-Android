@@ -52,3 +52,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     var dangerGlow = 0f
     var screenShake = 0f
     var elapsedTime = 0f
+    private var accumulator = 0f
+
+    init {

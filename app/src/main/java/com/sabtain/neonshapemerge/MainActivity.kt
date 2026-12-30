@@ -265,3 +265,6 @@ fun GameScreen() {
             board = if (engine.isDailyMode) network.dailyBoard else network.classicBoard,
             ticker = network.ticker
         )
+    }
+
+    if (showNameModal) {

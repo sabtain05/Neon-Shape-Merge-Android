@@ -31,3 +31,6 @@ class NeonShapeMergeTest {
         engine.stepPhysics(GameConstants.FIXED_DT)
         assertEquals(1, engine.orbs.size)
         assertEquals(1, engine.orbs.first().level)
+        assertEquals(10, engine.score)
+        assertEquals(1, engine.combo)
+    }

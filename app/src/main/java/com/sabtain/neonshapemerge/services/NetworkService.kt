@@ -115,3 +115,6 @@ class NetworkService(private val storage: StorageService) {
             else bestSubmittedClassic = max(bestSubmittedClassic, score)
             fetchNetworkData()
         }
+    }
+
+    suspend fun pushMergeTicker(tier: Int) {

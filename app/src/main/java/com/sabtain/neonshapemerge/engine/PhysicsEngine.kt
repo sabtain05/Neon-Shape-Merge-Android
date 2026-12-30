@@ -268,3 +268,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 c.y += c.vy * sdt
                 c.angle += c.angVel * sdt
                 c.angVel *= 0.997f
+
+                if (c.x - c.radius < 0f) {
+                    val imp = abs(c.vx)

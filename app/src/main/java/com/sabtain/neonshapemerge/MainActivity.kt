@@ -274,3 +274,6 @@ fun GameScreen() {
             onTextChange = { nameInput = it },
             onSave = {
                 showNameModal = false
+                val chosen = nameInput
+                scope.launch { network.registerProfile(chosen) }
+            },

@@ -157,3 +157,6 @@ fun GameScreen() {
                     engine.update(dt)
                     frameTick++
                 }
+                lastNs = nowNs
+            }
+        }

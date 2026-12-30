@@ -31,3 +31,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     val rng = Xoshiro128()
 
     val orbs = mutableListOf<Orb>()
+    val particles = mutableListOf<Particle>()
+    val shockwaves = mutableListOf<Shockwave>()
+    val floatingTexts = mutableListOf<FloatingText>()

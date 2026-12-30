@@ -199,3 +199,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             accumulator += cdt
             while (accumulator >= GameConstants.FIXED_DT) {
                 stepPhysics(GameConstants.FIXED_DT)
+                accumulator -= GameConstants.FIXED_DT
+            }
+        }

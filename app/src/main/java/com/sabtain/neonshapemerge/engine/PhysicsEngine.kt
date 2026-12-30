@@ -424,3 +424,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         return sb.toString()
     }
 
+    fun deserializeBoard(raw: String): Boolean {
+        val parts = raw.split("|")
+        if (parts.size < 13) return false

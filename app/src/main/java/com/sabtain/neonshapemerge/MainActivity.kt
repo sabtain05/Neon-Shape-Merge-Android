@@ -97,3 +97,6 @@ fun GameScreen() {
         }
     }
 
+    fun switchMode() {
+        if (engine.phase == GamePhase.PLAYING) saveBoard()
+        engine.isDailyMode = !engine.isDailyMode

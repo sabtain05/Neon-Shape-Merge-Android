@@ -16,3 +16,6 @@ class EngineCallbacks(
     val onDrop: ((Int) -> Unit)? = null,
     val onSwap: (() -> Unit)? = null,
     val onCollision: ((Float, Int) -> Unit)? = null,
+    val onMerge: ((Int, Int) -> Unit)? = null,
+    val onSupernova: (() -> Unit)? = null,
+    val onGameOver: (() -> Unit)? = null,

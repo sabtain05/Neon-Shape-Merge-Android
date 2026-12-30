@@ -19,3 +19,6 @@ object GameConstants {
     val BgColor = Color(0xFF0A0F1E)
     val PanelBg = Color(0xFF0F1428)
     val NeonCyan = Color(0xFF00FFFF)
+    val NeonGold = Color(0xFFFFD700)
+    val DangerRed = Color(0xFFFF1E38)
+

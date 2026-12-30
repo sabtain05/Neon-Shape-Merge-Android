@@ -40,3 +40,6 @@ fun GameCanvas(
     Canvas(modifier = modifier) {
         if (frameTick < 0L) return@Canvas
         val scale = min(size.width / GameConstants.BOX_WIDTH, size.height / GameConstants.BOX_HEIGHT)
+        val offsetX = (size.width - GameConstants.BOX_WIDTH * scale) * 0.5f
+        val offsetY = (size.height - GameConstants.BOX_HEIGHT * scale) * 0.5f
+        val shakeX = if (engine.screenShake > 0.01f) (Random.nextFloat() * 2f - 1f) * engine.screenShake else 0f

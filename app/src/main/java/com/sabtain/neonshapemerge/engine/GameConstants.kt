@@ -16,3 +16,6 @@ object GameConstants {
 
     const val FIREBASE_DB_URL = "https://neonshapemerge-default-rtdb.firebaseio.com"
 
+    val BgColor = Color(0xFF0A0F1E)
+    val PanelBg = Color(0xFF0F1428)
+    val NeonCyan = Color(0xFF00FFFF)

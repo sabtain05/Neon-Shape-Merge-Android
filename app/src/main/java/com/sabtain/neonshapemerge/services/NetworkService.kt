@@ -172,3 +172,6 @@ class NetworkService(private val storage: StorageService) {
             val keys = obj.keys()
             while (keys.hasNext()) {
                 val key = keys.next()
+                val item = obj.optJSONObject(key) ?: continue
+                val name = item.optString("name", "Anon").take(15)
+                val sc = item.optInt("score", 0)

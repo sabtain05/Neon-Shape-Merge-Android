@@ -22,3 +22,6 @@ fun DrawScope.drawNeonOrb(
     radius: Float,
     level: Int,
     scaleFactor: Float = 1f,
+    angleRad: Float = 0f,
+    squash: Float = 0f,
+    flash: Float = 0f,

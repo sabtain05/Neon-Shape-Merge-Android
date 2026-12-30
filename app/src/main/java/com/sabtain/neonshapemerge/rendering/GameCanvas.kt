@@ -142,3 +142,6 @@ fun GameCanvas(
                         drawCircle(
                             color = sw.color.copy(alpha = a * 0.78f),
                             radius = sw.radius,
+                            center = Offset(sw.x, sw.y),
+                            style = Stroke(width = max(1.5f, 5f * a)),
+                            blendMode = BlendMode.Plus

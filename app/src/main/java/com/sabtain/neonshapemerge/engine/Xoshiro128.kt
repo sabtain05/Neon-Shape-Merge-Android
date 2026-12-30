@@ -28,3 +28,6 @@ class Xoshiro128 {
         val t = state[1] shl 9
         state[2] = state[2] xor state[0]
         state[3] = state[3] xor state[1]
+        state[1] = state[1] xor state[2]
+        state[0] = state[0] xor state[3]
+        state[2] = state[2] xor t

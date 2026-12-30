@@ -124,3 +124,6 @@ fun GameScreen() {
             onSupernova = { audio.playSupernova() },
             onGameOver = {
                 audio.playGameOver()
+                storage.remove(boardKey(engine.isDailyMode))
+            },
+            onHighScore = { daily, sc ->

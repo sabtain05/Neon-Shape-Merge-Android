@@ -106,3 +106,6 @@ fun GameCanvas(
                     }
 
                     if (engine.phase == GamePhase.PLAYING && engine.dropTimer <= 0f) {
+                        val r = GameConstants.LevelRadii[engine.currentLevel]
+                        val ghostY = engine.computeGhostY(engine.hoverX, r)
+                        val curCol = GameConstants.LevelColors[engine.currentLevel]

@@ -13,3 +13,6 @@ import java.net.URL
 import kotlin.math.max
 import kotlin.random.Random
 
+class NetworkService(private val storage: StorageService) {
+    var playerId: String = ""
+    var username: String = ""

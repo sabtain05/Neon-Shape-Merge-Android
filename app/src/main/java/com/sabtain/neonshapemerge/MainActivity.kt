@@ -208,3 +208,6 @@ fun GameScreen() {
                             engine.setAimX(toBoxX(down.position.x))
                         }
                         var current = down
+                        while (true) {
+                            val event = awaitPointerEvent()
+                            val change = event.changes.firstOrNull { it.id == current.id } ?: break

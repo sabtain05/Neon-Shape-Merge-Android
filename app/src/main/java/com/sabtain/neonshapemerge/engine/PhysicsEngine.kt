@@ -397,3 +397,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             }
             callbacks.onBoardChanged?.invoke()
         }
+    }
+
+    private fun spawnParticles(x: Float, y: Float, color: Color, count: Int, speedScale: Float) {

@@ -73,3 +73,6 @@ fun GameCanvas(
                     for (sw in engine.shockwaves.takeLast(4)) {
                         val a = (sw.life / sw.maxLife).coerceIn(0f, 1f)
                         drawCircle(
+                            color = GameConstants.NeonCyan.copy(alpha = 0.16f * a),
+                            radius = sw.radius,
+                            center = Offset(sw.x, sw.y),

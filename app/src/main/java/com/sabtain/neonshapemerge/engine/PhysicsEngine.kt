@@ -244,3 +244,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             sw.life -= dt
             val prog = 1f - (sw.life / sw.maxLife).coerceIn(0f, 1f)
             sw.radius = 14f + (sw.maxRadius - 14f) * (1f - (1f - prog).pow(2.5f))
+        }
+        shockwaves.removeAll { it.life <= 0f }
+

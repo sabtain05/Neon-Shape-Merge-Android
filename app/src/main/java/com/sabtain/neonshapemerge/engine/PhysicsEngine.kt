@@ -205,3 +205,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
         var closestDist = 999f
         var hitRedLine = false
+        for (orb in orbs) {
+            if (orb.scaleAnim < 1f) orb.scaleAnim = min(1f, orb.scaleAnim + cdt * 6.5f)
+            orb.squash = if (orb.squash > 0.001f) orb.squash * exp(-12f * cdt) else 0f

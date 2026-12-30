@@ -133,3 +133,6 @@ class AudioHapticService(
         vibrate(if (level >= 5 || combo >= 3) 34 else 22, if (level >= 5 || combo >= 3) 180 else 120)
         val idx = (combo - 1).coerceIn(0, scale.lastIndex)
         val pitch = scale[idx] * (1.0 - min(level, 9) * 0.025)
+        playTone(false, pitch, pitch * 1.02, 0.24, 0.42f)
+        playTone(true, pitch * 1.5, pitch * 1.51, 0.18, 0.22f, 15L)
+        if (level >= 4) {

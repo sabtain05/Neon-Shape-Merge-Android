@@ -169,3 +169,6 @@ fun GameScreen() {
             .safeDrawingPadding()
     ) {
         TopHudBar(
+            score = engine.score,
+            highScore = engine.activeHighScore,
+            rival = network.computeNextRival(engine.isDailyMode, engine.score),

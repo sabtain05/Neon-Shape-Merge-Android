@@ -70,3 +70,6 @@ fun GameCanvas(
                         drawLine(gridColor, Offset(0f, y), Offset(GameConstants.BOX_WIDTH, y), strokeWidth = 1.2f)
                     }
 
+                    for (sw in engine.shockwaves.takeLast(4)) {
+                        val a = (sw.life / sw.maxLife).coerceIn(0f, 1f)
+                        drawCircle(

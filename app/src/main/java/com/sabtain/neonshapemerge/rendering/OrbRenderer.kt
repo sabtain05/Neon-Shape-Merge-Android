@@ -46,3 +46,6 @@ fun DrawScope.drawNeonOrb(
             )
 
             drawCircle(
+                brush = Brush.radialGradient(
+                    0f to Color(0xFF0A0F21).copy(alpha = alpha),
+                    0.72f to baseCol.copy(alpha = 0.48f * alpha),

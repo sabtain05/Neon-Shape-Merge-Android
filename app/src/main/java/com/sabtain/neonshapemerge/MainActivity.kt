@@ -229,3 +229,6 @@ fun GameScreen() {
 
             if (engine.phase == GamePhase.TITLE) {
                 Box(
+                    modifier = Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.78f)).clickable { engine.reset(); frameTick++ },
+                    contentAlignment = Alignment.Center
+                ) {

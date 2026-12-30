@@ -169,3 +169,6 @@ class NetworkService(private val storage: StorageService) {
     companion object {
         fun parseBoardJson(obj: JSONObject): List<LeaderboardEntry> {
             val list = mutableListOf<LeaderboardEntry>()
+            val keys = obj.keys()
+            while (keys.hasNext()) {
+                val key = keys.next()

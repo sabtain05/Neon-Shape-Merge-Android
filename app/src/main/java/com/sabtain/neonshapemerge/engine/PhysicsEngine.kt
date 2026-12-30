@@ -307,3 +307,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
             for (i in 0 until orbs.size) {
                 val a = orbs[i]
+                if (a.dead) continue
+                for (j in i + 1 until orbs.size) {
+                    val b = orbs[j]

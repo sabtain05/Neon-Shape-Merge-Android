@@ -67,3 +67,6 @@ class MainActivity : ComponentActivity() {
 fun GameScreen() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    val storage = remember { StorageService(context) }
+    val audio = remember { AudioHapticService(context, storage, scope) }
+    val network = remember { NetworkService(storage) }

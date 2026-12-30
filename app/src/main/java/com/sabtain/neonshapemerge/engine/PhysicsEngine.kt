@@ -400,3 +400,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     }
 
     private fun spawnParticles(x: Float, y: Float, color: Color, count: Int, speedScale: Float) {
+        repeat(count) {
+            val ang = Random.nextFloat() * (2f * PI.toFloat())
+            val spd = (70f + Random.nextFloat() * 190f) * speedScale

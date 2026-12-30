@@ -73,3 +73,6 @@ fun TopHudBar(
             Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 PillButton(if (isDailyMode) "DAILY" else "CLASSIC", modeCol, onToggleMode)
                 PillButton(if (isMuted) "SFX OFF" else "SFX ON", if (isMuted) GameConstants.DangerRed else GameConstants.NeonCyan, onToggleMute)
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                PillButton("RESTART", Color(0xFFFF6E6E), onRestart)

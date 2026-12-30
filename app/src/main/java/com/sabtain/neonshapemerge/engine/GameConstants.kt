@@ -10,3 +10,6 @@ object GameConstants {
     const val GRAVITY = 2000f
     const val FIXED_DT = 1f / 120f
     const val SUBSTEPS = 8
+    const val RESTITUTION = 0.2f
+    const val FRICTION = 0.99f
+    const val DROP_COOLDOWN = 0.45f

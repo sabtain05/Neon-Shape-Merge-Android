@@ -49,3 +49,6 @@ data class FloatingText(
     val color: Color,
     var life: Float,
     val maxLife: Float
+)
+
+data class MergeEvent(

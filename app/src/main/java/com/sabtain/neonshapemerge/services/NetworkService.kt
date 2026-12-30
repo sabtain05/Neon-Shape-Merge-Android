@@ -106,3 +106,6 @@ class NetworkService(private val storage: StorageService) {
         val now = System.currentTimeMillis()
         if (now - lastSubmitMs < 3000L) return
         lastSubmitMs = now
+
+        val path = if (isDaily) "/leaderboard_daily/${utcDateSeed()}/$playerId.json" else "/leaderboard_classic/$playerId.json"
+        val body = JSONObject().put("name", username).put("score", score).put("time", now)

@@ -178,3 +178,6 @@ fun GameScreen() {
             nextLevel = engine.nextLevel,
             elapsedTime = engine.elapsedTime,
             onToggleMode = { switchMode() },
+            onToggleMute = { isMuted = audio.toggleMute() },
+            onRestart = {
+                storage.remove(boardKey(engine.isDailyMode))

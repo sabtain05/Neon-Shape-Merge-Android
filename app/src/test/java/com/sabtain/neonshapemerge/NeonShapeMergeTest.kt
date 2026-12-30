@@ -25,3 +25,6 @@ class NeonShapeMergeTest {
     fun physicsEngineMergesIdenticalOrbs() {
         val engine = PhysicsEngine()
         engine.reset()
+        val r = GameConstants.LevelRadii[0]
+        engine.orbs.add(Orb(300f, 600f, level = 0, radius = r, mass = r * r, armed = true, scaleAnim = 1f))
+        engine.orbs.add(Orb(310f, 600f, level = 0, radius = r, mass = r * r, armed = true, scaleAnim = 1f))

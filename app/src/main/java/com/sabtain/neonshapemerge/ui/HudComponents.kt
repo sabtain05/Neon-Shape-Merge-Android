@@ -31,3 +31,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import com.sabtain.neonshapemerge.engine.GameConstants
+import com.sabtain.neonshapemerge.engine.LeaderboardEntry
+import com.sabtain.neonshapemerge.engine.RivalInfo
+import com.sabtain.neonshapemerge.rendering.MiniOrb

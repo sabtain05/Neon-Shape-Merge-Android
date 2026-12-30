@@ -166,3 +166,6 @@ fun GameScreen() {
         modifier = Modifier
             .fillMaxSize()
             .background(GameConstants.BgColor)
+            .safeDrawingPadding()
+    ) {
+        TopHudBar(

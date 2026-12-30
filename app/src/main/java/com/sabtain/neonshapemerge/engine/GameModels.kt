@@ -52,3 +52,6 @@ data class FloatingText(
 )
 
 data class MergeEvent(
+    val x: Float,
+    val y: Float,
+    val nextLevel: Int,

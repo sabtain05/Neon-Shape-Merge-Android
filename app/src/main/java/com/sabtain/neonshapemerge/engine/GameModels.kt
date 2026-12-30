@@ -40,3 +40,6 @@ data class Shockwave(
     val color: Color,
     var life: Float,
     val maxLife: Float
+)
+
+data class FloatingText(

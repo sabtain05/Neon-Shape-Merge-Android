@@ -226,3 +226,6 @@ fun GameScreen() {
                 }
         ) {
             GameCanvas(engine = engine, frameTick = frameTick, modifier = Modifier.fillMaxSize())
+
+            if (engine.phase == GamePhase.TITLE) {
+                Box(

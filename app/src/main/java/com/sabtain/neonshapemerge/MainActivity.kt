@@ -181,3 +181,6 @@ fun GameScreen() {
             onToggleMute = { isMuted = audio.toggleMute() },
             onRestart = {
                 storage.remove(boardKey(engine.isDailyMode))
+                engine.reset()
+                frameTick++
+            },

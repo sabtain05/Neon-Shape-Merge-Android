@@ -91,3 +91,6 @@ fun GameScreen() {
         storage.setInt("neon_high_daily_${engine.activeDaySeed}", engine.highScoreDaily)
     }
 
+    fun saveBoard() {
+        if (engine.phase == GamePhase.PLAYING) {
+            storage.setString(boardKey(engine.isDailyMode), engine.serializeBoard())

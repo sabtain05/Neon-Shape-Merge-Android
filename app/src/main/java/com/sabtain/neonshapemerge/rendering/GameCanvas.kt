@@ -67,3 +67,6 @@ fun GameCanvas(
                     }
                     for (j in 1 until 15) {
                         val y = j * (GameConstants.BOX_HEIGHT / 15f)
+                        drawLine(gridColor, Offset(0f, y), Offset(GameConstants.BOX_WIDTH, y), strokeWidth = 1.2f)
+                    }
+

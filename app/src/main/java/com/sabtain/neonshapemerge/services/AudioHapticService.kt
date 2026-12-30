@@ -37,3 +37,6 @@ class AudioHapticService(
         @Suppress("DEPRECATION")
         context.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     }
+
+    fun toggleMute(): Boolean {
+        isMuted = !isMuted

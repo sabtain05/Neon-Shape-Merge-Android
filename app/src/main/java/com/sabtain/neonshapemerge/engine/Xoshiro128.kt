@@ -25,3 +25,6 @@ class Xoshiro128 {
 
     fun nextUInt(): UInt {
         val res = rotl(state[0] + state[3], 7) + state[0]
+        val t = state[1] shl 9
+        state[2] = state[2] xor state[0]
+        state[3] = state[3] xor state[1]

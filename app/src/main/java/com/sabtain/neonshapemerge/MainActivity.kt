@@ -163,3 +163,6 @@ fun GameScreen() {
     }
 
     Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(GameConstants.BgColor)

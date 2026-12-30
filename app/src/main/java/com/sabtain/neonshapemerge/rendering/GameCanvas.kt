@@ -85,3 +85,6 @@ fun GameCanvas(
                         drawRect(
                             brush = Brush.verticalGradient(
                                 colors = listOf(GameConstants.DangerRed.copy(alpha = (engine.dangerGlow * pulse).coerceIn(0f, 0.7f)), Color.Transparent),
+                                startY = 0f,
+                                endY = GameConstants.BOX_HEIGHT * 0.24f
+                            ),

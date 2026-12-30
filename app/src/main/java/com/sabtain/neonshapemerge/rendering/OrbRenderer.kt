@@ -61,3 +61,6 @@ fun DrawScope.drawNeonOrb(
             drawCircle(
                 brush = Brush.radialGradient(
                     colors = listOf(Color.White.copy(alpha = 0.58f * alpha), Color.Transparent),
+                    center = specPos,
+                    radius = sr * 0.38f
+                ),

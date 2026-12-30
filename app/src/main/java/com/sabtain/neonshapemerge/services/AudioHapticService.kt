@@ -103,3 +103,6 @@ class AudioHapticService(
             }
         }
     }
+
+    fun playDrop(level: Int) {
+        if (isMuted) return

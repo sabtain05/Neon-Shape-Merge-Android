@@ -277,3 +277,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     c.angVel -= c.vy / max(c.radius * 2.5f, 12f) * 0.2f
                     if (imp > 85f) {
                         c.squash = min(0.22f, imp / 1400f)
+                        if (imp > maxImpact) { maxImpact = imp; maxImpactLvl = c.level }
+                    }
+                } else if (c.x + c.radius > GameConstants.BOX_WIDTH) {

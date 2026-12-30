@@ -85,3 +85,6 @@ class NetworkService(private val storage: StorageService) {
         val tick = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/ticker.json?orderBy=%22time%22&limitToLast=5")
 
         shallow?.let { runCatching { JSONObject(it) }.getOrNull()?.let { obj -> totalPlayers = obj.length() } }
+        classic?.let {
+            val obj = runCatching { JSONObject(it) }.getOrNull()
+            if (obj != null && !obj.has("error")) classicBoard = parseBoardJson(obj)

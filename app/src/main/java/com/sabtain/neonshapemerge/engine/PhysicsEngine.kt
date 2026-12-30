@@ -367,3 +367,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 if (m.nextLevel >= 6 || combo >= 3) hitstopTimer = max(hitstopTimer, 0.038f)
                 if (m.nextLevel >= 7) {
                     screenShake += (m.nextLevel - 6) * 4.5f
+                    callbacks.onHighTierMerge?.invoke(m.nextLevel + 1)
+                }
+                if (m.nextLevel < 10) {

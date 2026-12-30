@@ -217,3 +217,6 @@ fun NameModalDialog(
                 placeholder = { Text("Type username...", color = Color.White.copy(alpha = 0.35f)) },
                 modifier = Modifier.fillMaxWidth()
             )
+            Spacer(modifier = Modifier.height(14.dp))
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                OutlinedButton(onClick = onSecondary) { Text(if (isEdit) "CANCEL" else "GUEST", color = Color.White) }

@@ -25,3 +25,6 @@ class AudioHapticService(
     private val storage: StorageService,
     private val scope: CoroutineScope
 ) {
+    var isMuted: Boolean = storage.getBool("neon_muted", false)
+        private set
+

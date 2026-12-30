@@ -67,3 +67,6 @@ class AudioHapticService(
             val samples = ShortArray(count)
             var phase = 0.0
             for (i in 0 until count) {
+                val t = i.toDouble() / count
+                val freq = max(24.0, freqStart * (max(24.0, freqEnd) / max(24.0, freqStart)).pow(t))
+                phase += 2.0 * PI * freq / sampleRate

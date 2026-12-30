@@ -25,3 +25,6 @@ class NetworkService(private val storage: StorageService) {
     private var bestSubmittedDaily = 0
     private var lastSubmitMs = 0L
     private var lastTickerMs = 0L
+    private var lastTickerMsg = ""
+
+    fun sanitizeName(raw: String): String {

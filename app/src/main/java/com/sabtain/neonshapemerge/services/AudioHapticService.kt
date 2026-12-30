@@ -124,3 +124,6 @@ class AudioHapticService(
         lastCollisionMs = now
         vibrate(if (speed > 420f) 20 else 10, if (speed > 420f) 110 else 55)
         val norm = ((speed - 75f) / 580f).coerceIn(0f, 1f)
+        val base = max(180.0, 760.0 - level * 54.0) * (0.94 + Random.nextDouble() * 0.12)
+        playTone(false, base, base * 0.88, 0.06, 0.10f + norm * 0.28f)
+    }

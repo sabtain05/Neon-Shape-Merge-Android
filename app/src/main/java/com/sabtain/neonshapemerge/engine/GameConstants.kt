@@ -13,3 +13,6 @@ object GameConstants {
     const val RESTITUTION = 0.2f
     const val FRICTION = 0.99f
     const val DROP_COOLDOWN = 0.45f
+
+    const val FIREBASE_DB_URL = "https://neonshapemerge-default-rtdb.firebaseio.com"
+

@@ -157,3 +157,6 @@ fun NetworkPanel(
                 if (ticker.isEmpty()) {
                     Text("Waiting for Tier 8+ merges...", color = Color.White.copy(alpha = 0.45f), fontSize = 10.sp)
                 } else {
+                    ticker.take(3).forEach { line ->
+                        Text(line, color = Color.White.copy(alpha = 0.82f), fontSize = 10.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }

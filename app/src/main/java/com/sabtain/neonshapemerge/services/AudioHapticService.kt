@@ -148,3 +148,6 @@ class AudioHapticService(
         playTone(false, 1046.5, 1046.5, 0.70, 0.36f, 60L)
         playTone(false, 110.0, 32.0, 0.60, 0.50f)
     }
+
+    fun playGameOver() {
+        if (isMuted) return

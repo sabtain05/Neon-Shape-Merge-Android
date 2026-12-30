@@ -223,3 +223,6 @@ fun GameScreen() {
                             current = change
                         }
                     }
+                }
+        ) {
+            GameCanvas(engine = engine, frameTick = frameTick, modifier = Modifier.fillMaxSize())

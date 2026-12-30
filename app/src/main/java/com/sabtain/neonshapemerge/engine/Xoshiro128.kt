@@ -10,3 +10,6 @@ class Xoshiro128 {
 
     private fun splitMix32(box: UIntArray): UInt {
         box[0] = box[0] + 0x9E3779B9u
+        var z = box[0]
+        z = (z xor (z shr 16)) * 0x85EBCA6Bu
+        z = (z xor (z shr 13)) * 0xC2B2AE35u

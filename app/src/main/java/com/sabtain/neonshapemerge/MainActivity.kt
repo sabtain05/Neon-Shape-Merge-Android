@@ -118,3 +118,6 @@ fun GameScreen() {
     LaunchedEffect(Unit) {
         engine.callbacks = EngineCallbacks(
             onDrop = { audio.playDrop(it) },
+            onSwap = { audio.playSwap() },
+            onCollision = { spd, lvl -> audio.playCollision(spd, lvl) },
+            onMerge = { lvl, combo -> audio.playMerge(lvl, combo) },

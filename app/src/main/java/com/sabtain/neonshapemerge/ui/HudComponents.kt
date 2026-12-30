@@ -43,3 +43,6 @@ fun TopHudBar(
     isDailyMode: Boolean,
     isMuted: Boolean,
     holdLevel: Int,
+    nextLevel: Int,
+    elapsedTime: Float,
+    onToggleMode: () -> Unit,

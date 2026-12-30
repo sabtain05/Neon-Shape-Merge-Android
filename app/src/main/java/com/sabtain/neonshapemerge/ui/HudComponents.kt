@@ -145,3 +145,6 @@ fun NetworkPanel(
             .fillMaxWidth()
             .background(GameConstants.PanelBg)
             .border(1.dp, GameConstants.NeonCyan.copy(alpha = 0.35f))
+            .padding(horizontal = 12.dp, vertical = 7.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {

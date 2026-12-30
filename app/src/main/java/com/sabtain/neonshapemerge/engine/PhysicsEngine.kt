@@ -250,3 +250,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         for (t in floatingTexts) {
             t.y -= 36f * dt
             t.life -= dt
+        }
+        floatingTexts.removeAll { it.life <= 0f }
+    }

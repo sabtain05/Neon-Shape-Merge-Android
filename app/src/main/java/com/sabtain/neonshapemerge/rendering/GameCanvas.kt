@@ -145,3 +145,6 @@ fun GameCanvas(
                             center = Offset(sw.x, sw.y),
                             style = Stroke(width = max(1.5f, 5f * a)),
                             blendMode = BlendMode.Plus
+                        )
+                    }
+

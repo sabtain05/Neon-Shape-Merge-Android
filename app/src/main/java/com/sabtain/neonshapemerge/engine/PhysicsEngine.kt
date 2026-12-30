@@ -229,3 +229,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         val targetGlow = (1f - closestDist / 120f).coerceIn(0f, 1f)
         dangerGlow += (targetGlow - dangerGlow) * (cdt * 8f)
         updateVfx(cdt)
+    }
+
+    private fun updateVfx(dt: Float) {

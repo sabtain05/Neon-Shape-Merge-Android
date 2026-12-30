@@ -136,3 +136,6 @@ class NetworkService(private val storage: StorageService) {
             val e = board[i]
             if (e.id != playerId && e.score > currentScore) {
                 return RivalInfo(name = e.name, pointsNeeded = e.score - currentScore)
+            }
+        }
+        return if (currentScore > 0 && board.isNotEmpty()) RivalInfo(isRankOne = true) else RivalInfo()

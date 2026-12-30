@@ -28,3 +28,6 @@ class NetworkService(private val storage: StorageService) {
     private var lastTickerMsg = ""
 
     fun sanitizeName(raw: String): String {
+        val cleaned = raw.replace(Regex("[^a-zA-Z0-9 _-]"), "").trim()
+        return if (cleaned.isNotEmpty()) cleaned.take(15) else "Guest_${Random.nextInt(100, 1000)}"
+    }

@@ -37,3 +37,6 @@ fun GameCanvas(
     frameTick: Long,
     modifier: Modifier = Modifier
 ) {
+    Canvas(modifier = modifier) {
+        if (frameTick < 0L) return@Canvas
+        val scale = min(size.width / GameConstants.BOX_WIDTH, size.height / GameConstants.BOX_HEIGHT)

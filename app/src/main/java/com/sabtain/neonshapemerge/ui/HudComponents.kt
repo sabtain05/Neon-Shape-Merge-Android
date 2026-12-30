@@ -214,3 +214,6 @@ fun NameModalDialog(
                 value = text,
                 onValueChange = { if (it.length <= 15) onTextChange(it) },
                 singleLine = true,
+                placeholder = { Text("Type username...", color = Color.White.copy(alpha = 0.35f)) },
+                modifier = Modifier.fillMaxWidth()
+            )

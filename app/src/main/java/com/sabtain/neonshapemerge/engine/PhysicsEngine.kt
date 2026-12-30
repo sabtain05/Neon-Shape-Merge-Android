@@ -106,3 +106,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             setAimX(hoverX)
         }
         callbacks.onBoardChanged?.invoke()
+    }
+
+    fun reset(timeMillis: Long = System.currentTimeMillis()) {

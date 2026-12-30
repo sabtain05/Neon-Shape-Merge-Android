@@ -175,3 +175,6 @@ fun NetworkPanel(
                             i == 0 -> GameConstants.NeonGold
                             else -> Color.White.copy(alpha = 0.9f)
                         }
+                        Row(modifier = Modifier.fillMaxWidth()) {
+                            Text("${i + 1}. ${entry.name}", color = rowCol, fontSize = 11.sp, fontWeight = if (isSelf || i == 0) FontWeight.ExtraBold else FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                            Text("${entry.score}", color = rowCol, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)

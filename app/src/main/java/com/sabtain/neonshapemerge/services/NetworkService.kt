@@ -55,3 +55,6 @@ class NetworkService(private val storage: StorageService) {
     suspend fun registerProfile(rawName: String) {
         playerId = getOrCreatePlayerId()
         username = sanitizeName(rawName)
+        storage.setString("neon_username", username)
+        val nowMs = System.currentTimeMillis()
+        requestJson(

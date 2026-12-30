@@ -31,3 +31,6 @@ import kotlin.math.min
 import kotlin.math.sin
 import kotlin.random.Random
 
+@Composable
+fun GameCanvas(
+    engine: PhysicsEngine,

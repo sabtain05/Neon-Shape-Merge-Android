@@ -382,3 +382,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                             squash = 0.28f, flash = 0.95f
                         )
                     )
+                } else {
+                    maxTierReached = 9
+                    callbacks.onSupernova?.invoke()

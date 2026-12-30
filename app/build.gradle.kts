@@ -34,3 +34,6 @@ android {
     }
 
     buildFeatures {
+        compose = true
+    }
+}

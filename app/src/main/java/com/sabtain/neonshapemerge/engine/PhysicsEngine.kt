@@ -232,3 +232,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     }
 
     private fun updateVfx(dt: Float) {
+        val drag = exp(-2.6f * dt)
+        for (p in particles) {
+            p.vx *= drag; p.vy *= drag

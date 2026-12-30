@@ -13,3 +13,6 @@ class StorageService(context: Context) {
 
     fun getBool(key: String, fallback: Boolean = false): Boolean = prefs.getBoolean(key, fallback)
 
+    fun setString(key: String, value: String) {
+        prefs.edit().putString(key, value).apply()
+    }

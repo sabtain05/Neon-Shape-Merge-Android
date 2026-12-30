@@ -94,3 +94,6 @@ class AudioHapticService(
                     .setBufferSizeInBytes(samples.size * 2)
                     .setTransferMode(AudioTrack.MODE_STATIC)
                     .build()
+                track.write(samples, 0, samples.size)
+                track.play()
+                delay((durationSec * 1000).toLong() + 40L)

@@ -37,3 +37,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
     var currentLevel = 0
     var nextLevel = 0
+    var queuedAfterNext = -1
+    var holdLevel = -1
+    var maxTierReached = 0

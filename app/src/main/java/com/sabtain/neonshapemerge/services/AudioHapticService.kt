@@ -58,3 +58,6 @@ class AudioHapticService(
         freqEnd: Double,
         durationSec: Double,
         gain: Float,
+        delayMs: Long = 0L
+    ) {
+        if (isMuted) return

@@ -43,3 +43,6 @@ class AudioHapticService(
         storage.setBool("neon_muted", isMuted)
         return isMuted
     }
+
+    private fun vibrate(ms: Long, amplitude: Int) {
+        if (isMuted) return

@@ -13,3 +13,6 @@ data class Orb(
     var radius: Float,
     var mass: Float,
     var dead: Boolean = false,
+    var armed: Boolean = false,
+    var scaleAnim: Float = 0f,
+    var angle: Float = 0f,

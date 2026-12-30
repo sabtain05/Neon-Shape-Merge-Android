@@ -46,3 +46,6 @@ fun TopHudBar(
     nextLevel: Int,
     elapsedTime: Float,
     onToggleMode: () -> Unit,
+    onToggleMute: () -> Unit,
+    onRestart: () -> Unit,
+    onOpenName: () -> Unit,

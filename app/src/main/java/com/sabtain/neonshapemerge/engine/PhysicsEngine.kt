@@ -421,3 +421,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             if (c.dead) continue
             sb.append("${c.x},${c.y},${c.vx},${c.vy},${c.level},${c.angle},${c.angVel},${if (c.armed) 1 else 0};")
         }
+        return sb.toString()
+    }
+

@@ -73,3 +73,6 @@ class NetworkService(private val storage: StorageService) {
         if (obj.has("score")) {
             val sc = obj.optInt("score", 0)
             val body = JSONObject().put("name", username).put("score", sc).put("time", System.currentTimeMillis())
+            requestJson("PUT", "${GameConstants.FIREBASE_DB_URL}$path", body.toString())
+        }
+    }

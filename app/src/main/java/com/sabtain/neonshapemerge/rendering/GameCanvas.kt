@@ -127,3 +127,6 @@ fun GameCanvas(
                         drawNeonOrb(Offset(orb.x, orb.y), orb.radius, orb.level, orb.scaleAnim, orb.angle, orb.squash, orb.flash)
                     }
 
+                    if (engine.phase == GamePhase.PLAYING && engine.dropTimer <= 0f) {
+                        drawNeonOrb(
+                            center = Offset(engine.hoverX, GameConstants.SPAWN_OFFSET_Y),

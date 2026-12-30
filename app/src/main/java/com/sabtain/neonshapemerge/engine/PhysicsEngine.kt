@@ -406,3 +406,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             val life = 0.45f + Random.nextFloat() * 0.5f
             particles.add(Particle(x, y, cos(ang) * spd, sin(ang) * spd, color, life, life, 3f + Random.nextFloat() * 4f))
         }
+    }
+
+    private fun spawnShockwave(x: Float, y: Float, maxR: Float, color: Color, life: Float) {

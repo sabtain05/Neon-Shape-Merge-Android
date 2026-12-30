@@ -64,3 +64,6 @@ class AudioHapticService(
         scope.launch(Dispatchers.Default) {
             if (delayMs > 0L) delay(delayMs)
             val count = max(1, (sampleRate * durationSec).toInt())
+            val samples = ShortArray(count)
+            var phase = 0.0
+            for (i in 0 until count) {

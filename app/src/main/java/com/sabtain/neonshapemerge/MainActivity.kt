@@ -154,3 +154,6 @@ fun GameScreen() {
             withFrameNanos { nowNs ->
                 if (lastNs != 0L) {
                     val dt = (nowNs - lastNs) / 1_000_000_000f
+                    engine.update(dt)
+                    frameTick++
+                }

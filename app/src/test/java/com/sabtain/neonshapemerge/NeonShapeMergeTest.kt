@@ -37,3 +37,6 @@ class NeonShapeMergeTest {
 
     @Test
     fun supernovaTriggersOnTier9Merge() {
+        var hit = false
+        val engine = PhysicsEngine(EngineCallbacks(onSupernova = { hit = true }))
+        engine.reset()

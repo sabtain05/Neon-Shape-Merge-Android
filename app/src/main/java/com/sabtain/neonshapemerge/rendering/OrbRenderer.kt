@@ -58,3 +58,6 @@ fun DrawScope.drawNeonOrb(
             )
 
             val specPos = Offset(-sr * 0.30f, -sr * 0.32f)
+            drawCircle(
+                brush = Brush.radialGradient(
+                    colors = listOf(Color.White.copy(alpha = 0.58f * alpha), Color.Transparent),

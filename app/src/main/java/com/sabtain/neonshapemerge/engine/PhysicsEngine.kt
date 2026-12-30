@@ -274,3 +274,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     c.x = c.radius
                     c.vx *= -GameConstants.RESTITUTION
                     c.vy *= GameConstants.FRICTION
+                    c.angVel -= c.vy / max(c.radius * 2.5f, 12f) * 0.2f
+                    if (imp > 85f) {
+                        c.squash = min(0.22f, imp / 1400f)

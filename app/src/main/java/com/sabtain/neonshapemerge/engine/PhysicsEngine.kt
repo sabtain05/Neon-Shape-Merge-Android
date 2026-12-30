@@ -91,3 +91,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         setAimX(hoverX)
     }
 
+    fun doHoldSwap() {
+        if (phase != GamePhase.PLAYING) return
+        callbacks.onSwap?.invoke()

@@ -115,3 +115,6 @@ private fun SlotBox(label: String, borderCol: Color, orbLevel: Int, angle: Float
         if (orbLevel >= 0) MiniOrb(orbLevel, 12.5f, angleRad = angle)
         else Text("TAP", color = Color.White.copy(alpha = 0.35f), fontSize = 9.5.sp, fontWeight = FontWeight.Bold)
     }
+}
+
+@Composable

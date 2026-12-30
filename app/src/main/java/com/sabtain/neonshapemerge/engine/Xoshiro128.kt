@@ -37,3 +37,6 @@ class Xoshiro128 {
 
     fun nextInt(lo: Int, hi: Int): Int {
         val span = (hi - lo + 1).toUInt()
+        return lo + (nextUInt() % span).toInt()
+    }
+}

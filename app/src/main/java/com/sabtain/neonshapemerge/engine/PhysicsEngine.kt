@@ -172,3 +172,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         phase = GamePhase.GAME_OVER
         dangerGlow = 1f
         screenShake = 14f
+        callbacks.onGameOver?.invoke()
+        if (score > activeHighScore) {
+            activeHighScore = score

@@ -97,3 +97,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (holdLevel < 0) {
             holdLevel = currentLevel
             advanceQueue()
+        } else {
+            val retrieved = holdLevel
+            holdLevel = -1

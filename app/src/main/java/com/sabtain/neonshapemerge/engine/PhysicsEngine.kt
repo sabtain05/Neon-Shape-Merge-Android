@@ -151,3 +151,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         callbacks.onBoardChanged?.invoke()
         return true
     }
+
+    fun computeGhostY(x: Float, r: Float): Float {
+        var bestY = GameConstants.BOX_HEIGHT - r

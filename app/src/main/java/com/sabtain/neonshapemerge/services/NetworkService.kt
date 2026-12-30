@@ -49,3 +49,6 @@ class NetworkService(private val storage: StorageService) {
             registerProfile(savedName)
             return true
         }
+        return false
+    }
+

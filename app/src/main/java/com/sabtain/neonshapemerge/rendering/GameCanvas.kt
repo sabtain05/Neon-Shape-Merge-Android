@@ -91,3 +91,6 @@ fun GameCanvas(
                             size = Size(GameConstants.BOX_WIDTH, GameConstants.BOX_HEIGHT * 0.24f)
                         )
                     }
+
+                    val dangerAlpha = (0.5f + 0.45f * sin(engine.elapsedTime * (4f + engine.dangerGlow * 10f))).coerceIn(0f, 1f)
+                    var dx = 0f

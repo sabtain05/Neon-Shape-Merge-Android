@@ -163,3 +163,6 @@ class NetworkService(private val storage: StorageService) {
                 null
             } finally {
                 conn?.disconnect()
+            }
+        }
+

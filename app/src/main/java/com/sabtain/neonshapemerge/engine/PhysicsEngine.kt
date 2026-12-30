@@ -34,3 +34,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     val particles = mutableListOf<Particle>()
     val shockwaves = mutableListOf<Shockwave>()
     val floatingTexts = mutableListOf<FloatingText>()
+
+    var currentLevel = 0
+    var nextLevel = 0

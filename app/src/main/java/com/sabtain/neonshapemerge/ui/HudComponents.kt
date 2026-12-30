@@ -106,3 +106,6 @@ private fun SlotBox(label: String, borderCol: Color, orbLevel: Int, angle: Float
     val mod = Modifier
         .size(width = 50.dp, height = 56.dp)
         .clip(RoundedCornerShape(10.dp))
+        .background(GameConstants.PanelBg.copy(alpha = 0.92f))
+        .border(1.2.dp, borderCol.copy(alpha = 0.7f), RoundedCornerShape(10.dp))
+        .let { if (onClick != null) it.clickable(onClick = onClick) else it }

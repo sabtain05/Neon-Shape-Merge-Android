@@ -214,3 +214,6 @@ fun GameScreen() {
                             if (engine.phase == GamePhase.PLAYING && !showNameModal) {
                                 engine.setAimX(toBoxX(change.position.x))
                             }
+                            if (!change.pressed) {
+                                if (engine.phase == GamePhase.PLAYING && !showNameModal) {
+                                    engine.dropCurrentOrb()

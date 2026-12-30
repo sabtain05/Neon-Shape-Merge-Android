@@ -145,3 +145,4 @@ private fun starPath(outerR: Float, innerR: Float, points: Int): Path {
     }
     path.close()
     return path
+}

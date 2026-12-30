@@ -343,3 +343,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                             val imp = abs(vn)
                             if (imp > 85f) {
                                 val sq = min(0.22f, imp / 1450f)
+                                a.squash = max(a.squash, sq); b.squash = max(b.squash, sq)
+                                if (imp > maxImpact) { maxImpact = imp; maxImpactLvl = max(a.level, b.level) }
+                            }

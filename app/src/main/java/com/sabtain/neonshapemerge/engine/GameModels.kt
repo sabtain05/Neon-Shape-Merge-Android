@@ -64,3 +64,6 @@ data class MergeEvent(
 data class LeaderboardEntry(
     val id: String,
     val name: String,
+    val score: Int
+)
+

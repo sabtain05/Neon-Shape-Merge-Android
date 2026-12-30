@@ -190,3 +190,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (comboTimer > 0f) {
             comboTimer -= cdt
             if (comboTimer <= 0f) combo = 0
+        }
+        if (dropTimer > 0f) dropTimer = max(0f, dropTimer - cdt)
+

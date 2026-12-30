@@ -430,3 +430,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         val savedDay = parts[0].toIntOrNull() ?: 0
         if (isDailyMode && savedDay != activeDaySeed) return false
         val savedCount = parts[11].toIntOrNull() ?: 0
+        if (savedCount <= 0 || savedCount > 120) return false
+
+        val loaded = mutableListOf<Orb>()

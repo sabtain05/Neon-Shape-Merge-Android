@@ -82,3 +82,6 @@ fun TopHudBar(
 
         Spacer(modifier = Modifier.width(6.dp))
         SlotBox(if (holdLevel >= 0) "USE" else "HOLD", if (holdLevel >= 0) GameConstants.NeonGold else GameConstants.NeonCyan, holdLevel, elapsedTime * 0.5f, onHoldSwap)
+        Spacer(modifier = Modifier.width(5.dp))
+        SlotBox("NEXT", Color.White.copy(alpha = 0.4f), nextLevel, elapsedTime * 0.6f, null)
+    }

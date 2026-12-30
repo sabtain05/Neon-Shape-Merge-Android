@@ -22,3 +22,6 @@ class Xoshiro128 {
             state[i] = splitMix32(box)
         }
     }
+
+    fun nextUInt(): UInt {
+        val res = rotl(state[0] + state[3], 7) + state[0]

@@ -70,3 +70,6 @@ class AudioHapticService(
                 val t = i.toDouble() / count
                 val freq = max(24.0, freqStart * (max(24.0, freqEnd) / max(24.0, freqStart)).pow(t))
                 phase += 2.0 * PI * freq / sampleRate
+                val wave = if (triangle) (2.0 / PI) * asin(sin(phase)) else sin(phase)
+                val attack = min(1.0, (i.toDouble() / sampleRate) / 0.005)
+                val decay = 0.001.pow(t)

@@ -61,3 +61,6 @@ class NetworkService(private val storage: StorageService) {
             "PUT",
             "${GameConstants.FIREBASE_DB_URL}/players/$playerId.json",
             JSONObject().put("name", username).put("time", nowMs).toString()
+        )
+        syncLeaderboardName("/leaderboard_classic/$playerId.json")
+        syncLeaderboardName("/leaderboard_daily/${utcDateSeed()}/$playerId.json")

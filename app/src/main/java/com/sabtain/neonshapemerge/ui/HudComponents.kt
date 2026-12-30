@@ -52,3 +52,6 @@ fun TopHudBar(
     onHoldSwap: () -> Unit
 ) {
     val modeCol = if (isDailyMode) GameConstants.NeonGold else GameConstants.NeonCyan
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.Top

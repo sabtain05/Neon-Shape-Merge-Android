@@ -67,3 +67,6 @@ data class LeaderboardEntry(
     val score: Int
 )
 
+data class RivalInfo(
+    val name: String? = null,
+    val pointsNeeded: Int = 0,

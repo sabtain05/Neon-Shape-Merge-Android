@@ -163,3 +163,6 @@ fun GameCanvas(
                         textSize = 24f
                         typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
                     }
+                    for (t in engine.floatingTexts) {
+                        val a = (t.life / t.maxLife).coerceIn(0f, 1f)
+                        textPaint.color = t.color.copy(alpha = a).toArgb()

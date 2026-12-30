@@ -178,3 +178,6 @@ class NetworkService(private val storage: StorageService) {
                 if (sc in 1..500_000) list.add(LeaderboardEntry(key, name, sc))
             }
             return list.sortedByDescending { it.score }.take(10)
+        }
+
+        fun parseTickerJson(obj: JSONObject): List<String> {

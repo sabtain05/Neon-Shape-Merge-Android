@@ -391,3 +391,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     spawnShockwave(m.x, m.y, 380f, GameConstants.NeonCyan, 0.75f)
                 }
             }
+            if (score > activeHighScore) {
+                activeHighScore = score
+                callbacks.onHighScore?.invoke(isDailyMode, score)

@@ -64,3 +64,6 @@ fun TopHudBar(
             Text("HIGH: $highScore", color = Color.White.copy(alpha = 0.65f), fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
             when {
                 rival.name != null -> Text("RIVAL: +${rival.pointsNeeded} to pass ${rival.name}", color = GameConstants.NeonGold, fontSize = 10.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                rival.isRankOne -> Text("RANK #1 IN ARENA!", color = GameConstants.NeonCyan, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+                else -> Spacer(modifier = Modifier.height(13.dp))
+            }

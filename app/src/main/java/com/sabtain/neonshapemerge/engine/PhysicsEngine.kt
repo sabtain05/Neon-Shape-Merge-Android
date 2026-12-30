@@ -223,3 +223,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
         if (hitRedLine) {
             triggerGameOver()
+            return
+        }
+

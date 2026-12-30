@@ -70,3 +70,6 @@ fun DrawScope.drawNeonOrb(
 
             rotate(degrees = (angleRad * 180f / PI.toFloat()), pivot = Offset.Zero) {
                 drawTierGlyph(sr, level, alpha)
+            }
+
+            val rimWidth = max(1.4f, sr * 0.075f)

@@ -157,3 +157,6 @@ class NetworkService(private val storage: StorageService) {
                 }
                 if (conn.responseCode in 200..299) {
                     val text = conn.inputStream.bufferedReader().use { it.readText() }
+                    if (text.isEmpty() || text == "null") null else text
+                } else null
+            } catch (_: Exception) {

@@ -40,3 +40,6 @@ class Xoshiro128 {
         return lo + (nextUInt() % span).toInt()
     }
 }
+
+fun utcDateSeed(timeMillis: Long = System.currentTimeMillis()): Int {
+    val cal = Calendar.getInstance(TimeZone.getTimeZone("UTC"))

@@ -118,3 +118,6 @@ class NetworkService(private val storage: StorageService) {
     }
 
     suspend fun pushMergeTicker(tier: Int) {
+        if (username.isEmpty()) return
+        val now = System.currentTimeMillis()
+        val msg = if (tier >= 10) "$username hit SUPERNOVA!" else "$username forged Tier $tier!"

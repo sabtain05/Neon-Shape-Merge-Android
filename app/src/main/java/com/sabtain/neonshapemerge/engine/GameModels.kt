@@ -31,3 +31,6 @@ data class Particle(
     val maxLife: Float,
     val radius: Float
 )
+
+data class Shockwave(
+    val x: Float,

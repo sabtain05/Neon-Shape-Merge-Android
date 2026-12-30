@@ -145,3 +145,6 @@ fun GameScreen() {
         }
         launch {
             while (isActive) {
+                network.fetchNetworkData()
+                delay(15_000L)
+            }

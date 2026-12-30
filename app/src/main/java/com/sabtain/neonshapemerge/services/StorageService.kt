@@ -22,3 +22,6 @@ class StorageService(context: Context) {
     }
 
     fun setBool(key: String, value: Boolean) {
+        prefs.edit().putBoolean(key, value).apply()
+    }
+

@@ -385,3 +385,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 } else {
                     maxTierReached = 9
                     callbacks.onSupernova?.invoke()
+                    hitstopTimer = 0.065f; screenShake += 22f; score += 10000
+                    floatingTexts.add(FloatingText(m.x, m.y, "SUPERNOVA! +10000", Color.White, 1.2f, 1.2f))
+                    spawnParticles(m.x, m.y, Color.White, 64, 1.6f)

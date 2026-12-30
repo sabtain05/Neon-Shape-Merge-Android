@@ -94,3 +94,6 @@ class NetworkService(private val storage: StorageService) {
             if (obj != null && !obj.has("error")) dailyBoard = parseBoardJson(obj)
         }
         tick?.let {
+            val obj = runCatching { JSONObject(it) }.getOrNull()
+            if (obj != null && !obj.has("error")) ticker = parseTickerJson(obj)
+        }

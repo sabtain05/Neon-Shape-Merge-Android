@@ -148,3 +148,6 @@ class NetworkService(private val storage: StorageService) {
                 conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
                     requestMethod = method
                     connectTimeout = 6000
+                    readTimeout = 8000
+                    setRequestProperty("Content-Type", "application/json")
+                    if (body != null) {

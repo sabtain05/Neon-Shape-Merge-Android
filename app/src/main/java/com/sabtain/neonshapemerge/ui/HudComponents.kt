@@ -169,3 +169,6 @@ fun NetworkPanel(
                     Text("No scores yet", color = Color.White.copy(alpha = 0.5f), fontSize = 11.sp)
                 } else {
                     board.take(5).forEachIndexed { i, entry ->
+                        val isSelf = entry.id == playerId
+                        val rowCol = when {
+                            isSelf -> GameConstants.NeonCyan

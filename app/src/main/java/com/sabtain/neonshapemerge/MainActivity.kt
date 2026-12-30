@@ -151,3 +151,6 @@ fun GameScreen() {
         }
         var lastNs = 0L
         while (isActive) {
+            withFrameNanos { nowNs ->
+                if (lastNs != 0L) {
+                    val dt = (nowNs - lastNs) / 1_000_000_000f

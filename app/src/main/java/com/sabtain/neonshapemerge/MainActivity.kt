@@ -244,3 +244,6 @@ fun GameScreen() {
                 Box(
                     modifier = Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.80f)).clickable { storage.remove(boardKey(engine.isDailyMode)); engine.reset(); frameTick++ },
                     contentAlignment = Alignment.Center
+                ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("GAME OVER", color = GameConstants.DangerRed, fontSize = 34.sp, fontWeight = FontWeight.Black)

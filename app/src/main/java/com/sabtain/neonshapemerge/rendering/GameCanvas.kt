@@ -157,3 +157,6 @@ fun GameCanvas(
                         drawCircle(p.color.copy(alpha = a * 0.55f), radius = p.radius * a * 1.4f, center = pos, blendMode = BlendMode.Plus)
                     }
 
+                    val textPaint = Paint().apply {
+                        isAntiAlias = true
+                        textAlign = Paint.Align.CENTER

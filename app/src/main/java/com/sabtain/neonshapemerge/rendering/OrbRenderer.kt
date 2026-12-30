@@ -43,3 +43,6 @@ fun DrawScope.drawNeonOrb(
                 ),
                 radius = sr * 1.38f,
                 center = Offset.Zero
+            )
+
+            drawCircle(

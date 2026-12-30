@@ -22,3 +22,6 @@ class NetworkService(private val storage: StorageService) {
     var ticker: List<String> = emptyList()
 
     private var bestSubmittedClassic = 0
+    private var bestSubmittedDaily = 0
+    private var lastSubmitMs = 0L
+    private var lastTickerMs = 0L

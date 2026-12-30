@@ -94,3 +94,6 @@ private fun PillButton(label: String, color: Color, onClick: () -> Unit) {
             .clip(RoundedCornerShape(7.dp))
             .background(color.copy(alpha = 0.14f))
             .border(1.dp, color.copy(alpha = 0.65f), RoundedCornerShape(7.dp))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 7.dp, vertical = 4.dp)
+    ) {

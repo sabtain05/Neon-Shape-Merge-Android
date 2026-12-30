@@ -259,3 +259,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         val merges = mutableListOf<MergeEvent>()
         var maxImpact = 0f
         var maxImpactLvl = 0
+
+        repeat(GameConstants.SUBSTEPS) {
+            for (c in orbs) {

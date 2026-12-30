@@ -358,3 +358,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         if (merges.isNotEmpty()) {
             for (m in merges) {
                 combo++; comboTimer = 1.15f
+                val pts = m.nextLevel * m.nextLevel * 10 * combo
+                score += pts
+                val mCol = GameConstants.LevelColors[min(m.nextLevel - 1, 9)]

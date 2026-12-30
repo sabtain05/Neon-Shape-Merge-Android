@@ -37,3 +37,6 @@ class NetworkService(private val storage: StorageService) {
         if (saved != null && saved.length in 6..32) return saved
         val ts = System.currentTimeMillis().toString(36)
         val salt = Random.nextInt(1000, Int.MAX_VALUE).toString(36)
+        val generated = "p_${ts}_$salt"
+        storage.setString("neon_player_id", generated)
+        return generated

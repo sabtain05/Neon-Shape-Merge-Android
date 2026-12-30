@@ -88,3 +88,6 @@ fun GameScreen() {
 
     fun saveScores() {
         storage.setInt("neon_high_classic", engine.highScoreClassic)
+        storage.setInt("neon_high_daily_${engine.activeDaySeed}", engine.highScoreDaily)
+    }
+

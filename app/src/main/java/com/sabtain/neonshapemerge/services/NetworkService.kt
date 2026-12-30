@@ -103,3 +103,6 @@ class NetworkService(private val storage: StorageService) {
         if (playerId.isEmpty() || username.isEmpty() || score <= 0 || score > 500_000) return
         val best = if (isDaily) bestSubmittedDaily else bestSubmittedClassic
         if (score <= best) return
+        val now = System.currentTimeMillis()
+        if (now - lastSubmitMs < 3000L) return
+        lastSubmitMs = now

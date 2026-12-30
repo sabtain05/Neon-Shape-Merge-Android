@@ -184,3 +184,6 @@ fun GameScreen() {
                 engine.reset()
                 frameTick++
             },
+            onOpenName = {
+                nameInput = network.username
+                nameModalIsEdit = true

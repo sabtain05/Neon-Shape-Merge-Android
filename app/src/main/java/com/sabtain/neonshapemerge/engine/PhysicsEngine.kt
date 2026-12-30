@@ -22,3 +22,6 @@ class EngineCallbacks(
     val onHighScore: ((Boolean, Int) -> Unit)? = null,
     val onHighTierMerge: ((Int) -> Unit)? = null,
     val onBoardChanged: (() -> Unit)? = null
+)
+
+class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {

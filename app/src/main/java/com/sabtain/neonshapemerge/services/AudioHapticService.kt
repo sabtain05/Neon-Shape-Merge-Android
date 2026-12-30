@@ -121,3 +121,6 @@ class AudioHapticService(
         if (isMuted || speed < 85f) return
         val now = System.currentTimeMillis()
         if (now - lastCollisionMs < 55L) return
+        lastCollisionMs = now
+        vibrate(if (speed > 420f) 20 else 10, if (speed > 420f) 110 else 55)
+        val norm = ((speed - 75f) / 580f).coerceIn(0f, 1f)

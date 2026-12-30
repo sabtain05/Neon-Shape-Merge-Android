@@ -340,3 +340,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                             val vt = relVx * (-ny) + relVy * nx
                             a.angVel += (vt / max(a.radius, 12f)) * 0.08f
                             b.angVel -= (vt / max(b.radius, 12f)) * 0.08f
+                            val imp = abs(vn)
+                            if (imp > 85f) {
+                                val sq = min(0.22f, imp / 1450f)

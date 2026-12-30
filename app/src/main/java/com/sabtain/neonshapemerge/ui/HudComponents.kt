@@ -187,3 +187,6 @@ fun NetworkPanel(
         Text("A Sabtain Ali production", color = Color.White.copy(alpha = 0.42f), fontSize = 10.sp)
     }
 }
+
+@Composable
+fun NameModalDialog(

@@ -190,3 +190,6 @@ fun MiniOrb(level: Int, radiusDp: Float, alpha: Float = 1f, angleRad: Float = 0f
             center = Offset(size.width * 0.5f, size.height * 0.5f),
             radius = radiusDp.dp.toPx(),
             level = level,
+            angleRad = angleRad,
+            alpha = alpha
+        )

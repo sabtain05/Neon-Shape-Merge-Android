@@ -184,3 +184,6 @@ fun GameCanvas(
 
 @Composable
 fun MiniOrb(level: Int, radiusDp: Float, alpha: Float = 1f, angleRad: Float = 0f) {
+    val dim = (radiusDp * 2.6f).dp
+    Canvas(modifier = Modifier.size(dim)) {
+        drawNeonOrb(

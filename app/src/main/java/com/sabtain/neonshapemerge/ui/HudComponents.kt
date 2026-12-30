@@ -88,3 +88,6 @@ fun TopHudBar(
 }
 
 @Composable
+private fun PillButton(label: String, color: Color, onClick: () -> Unit) {
+    Box(
+        modifier = Modifier

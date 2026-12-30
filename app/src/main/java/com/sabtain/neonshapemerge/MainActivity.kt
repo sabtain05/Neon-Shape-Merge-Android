@@ -256,3 +256,6 @@ fun GameScreen() {
                 }
             }
         }
+
+        EvolutionRingBar(maxTierReached = engine.maxTierReached, elapsedTime = engine.elapsedTime)
+        NetworkPanel(

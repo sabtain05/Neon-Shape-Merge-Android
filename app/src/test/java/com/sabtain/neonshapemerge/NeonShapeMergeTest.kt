@@ -91,3 +91,6 @@ class NeonShapeMergeTest {
             .put("c", JSONObject().put("name", "Invalid").put("score", 9999999))
         val entries = NetworkService.parseBoardJson(json)
         assertEquals(2, entries.size)
+        assertEquals("Sabtain05", entries.first().name)
+        assertEquals(18420, entries.first().score)
+    }

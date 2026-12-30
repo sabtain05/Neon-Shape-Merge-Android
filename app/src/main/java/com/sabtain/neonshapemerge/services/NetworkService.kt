@@ -100,3 +100,6 @@ class NetworkService(private val storage: StorageService) {
     }
 
     suspend fun submitScore(isDaily: Boolean, score: Int) {
+        if (playerId.isEmpty() || username.isEmpty() || score <= 0 || score > 500_000) return
+        val best = if (isDaily) bestSubmittedDaily else bestSubmittedClassic
+        if (score <= best) return

@@ -256,3 +256,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
     fun stepPhysics(dt: Float) {
         val sdt = dt / GameConstants.SUBSTEPS
+        val merges = mutableListOf<MergeEvent>()
+        var maxImpact = 0f
+        var maxImpactLvl = 0

@@ -76,3 +76,6 @@ fun GameCanvas(
                             color = GameConstants.NeonCyan.copy(alpha = 0.16f * a),
                             radius = sw.radius,
                             center = Offset(sw.x, sw.y),
+                            style = Stroke(width = 14f * a)
+                        )
+                    }

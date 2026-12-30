@@ -25,3 +25,6 @@ fun DrawScope.drawNeonOrb(
     angleRad: Float = 0f,
     squash: Float = 0f,
     flash: Float = 0f,
+    alpha: Float = 1f
+) {
+    val sr = radius * scaleFactor

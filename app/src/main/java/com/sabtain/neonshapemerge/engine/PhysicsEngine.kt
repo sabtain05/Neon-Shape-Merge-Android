@@ -64,3 +64,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         get() = if (isDailyMode) highScoreDaily else highScoreClassic
         set(value) {
             if (isDailyMode) highScoreDaily = value else highScoreClassic = value
+        }
+
+    fun seedForMode(timeMillis: Long = System.currentTimeMillis()) {

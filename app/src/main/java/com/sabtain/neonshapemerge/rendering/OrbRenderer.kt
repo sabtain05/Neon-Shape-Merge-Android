@@ -136,3 +136,6 @@ private fun polygonPath(radius: Float, sides: Int): Path {
 private fun starPath(outerR: Float, innerR: Float, points: Int): Path {
     val path = Path()
     val total = points * 2
+    for (i in 0 until total) {
+        val r = if (i % 2 == 0) outerR else innerR
+        val a = (i * PI.toFloat() / points) - PI.toFloat() * 0.5f

@@ -67,3 +67,6 @@ fun DrawScope.drawNeonOrb(
                 radius = sr * 0.38f,
                 center = specPos
             )
+
+            rotate(degrees = (angleRad * 180f / PI.toFloat()), pivot = Offset.Zero) {
+                drawTierGlyph(sr, level, alpha)

@@ -145,3 +145,6 @@ class NetworkService(private val storage: StorageService) {
         withContext(Dispatchers.IO) {
             var conn: HttpURLConnection? = null
             try {
+                conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
+                    requestMethod = method
+                    connectTimeout = 6000

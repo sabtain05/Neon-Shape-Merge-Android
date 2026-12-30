@@ -79,3 +79,6 @@ fun DrawScope.drawNeonOrb(
                 center = Offset.Zero,
                 style = Stroke(width = rimWidth)
             )
+
+            if (flash > 0.01f) {
+                drawCircle(

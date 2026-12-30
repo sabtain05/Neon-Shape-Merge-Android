@@ -217,3 +217,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     val dLine = (orb.y - orb.radius) - GameConstants.DANGER_OFFSET_Y
                     if (dLine < closestDist) closestDist = dLine
                     if (orb.y - orb.radius <= GameConstants.DANGER_OFFSET_Y) hitRedLine = true
+                }
+            }
+        }

@@ -184,3 +184,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     fun update(dt: Float) {
         val cdt = dt.coerceIn(0f, 0.1f)
         elapsedTime += cdt
+        if (phase != GamePhase.PLAYING) return
+
+        if (screenShake > 0f) screenShake = max(0f, screenShake - cdt * 55f)

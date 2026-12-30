@@ -130,3 +130,6 @@ private fun polygonPath(radius: Float, sides: Int): Path {
         if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)
     }
     path.close()
+    return path
+}
+

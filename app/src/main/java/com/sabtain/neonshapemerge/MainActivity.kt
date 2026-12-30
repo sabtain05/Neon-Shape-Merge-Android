@@ -280,3 +280,6 @@ fun GameScreen() {
             onSecondary = {
                 showNameModal = false
                 if (!nameModalIsEdit) scope.launch { network.registerProfile("") }
+            }
+        )
+    }

@@ -85,3 +85,6 @@ fun DrawScope.drawNeonOrb(
                     color = Color.White.copy(alpha = (flash.coerceIn(0f, 1f) * alpha)),
                     radius = sr,
                     center = Offset.Zero
+                )
+            }
+        }

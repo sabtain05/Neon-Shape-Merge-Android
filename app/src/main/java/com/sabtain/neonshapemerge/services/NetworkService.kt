@@ -46,3 +46,6 @@ class NetworkService(private val storage: StorageService) {
         playerId = getOrCreatePlayerId()
         val savedName = (storage.getString("neon_username") ?: "").trim()
         if (savedName.isNotEmpty()) {
+            registerProfile(savedName)
+            return true
+        }

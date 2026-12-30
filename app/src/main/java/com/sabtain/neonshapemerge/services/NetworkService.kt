@@ -88,3 +88,6 @@ class NetworkService(private val storage: StorageService) {
         classic?.let {
             val obj = runCatching { JSONObject(it) }.getOrNull()
             if (obj != null && !obj.has("error")) classicBoard = parseBoardJson(obj)
+        }
+        daily?.let {
+            val obj = runCatching { JSONObject(it) }.getOrNull()

@@ -211,3 +211,6 @@ fun GameScreen() {
                         while (true) {
                             val event = awaitPointerEvent()
                             val change = event.changes.firstOrNull { it.id == current.id } ?: break
+                            if (engine.phase == GamePhase.PLAYING && !showNameModal) {
+                                engine.setAimX(toBoxX(change.position.x))
+                            }

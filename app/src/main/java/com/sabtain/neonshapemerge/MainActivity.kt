@@ -262,3 +262,6 @@ fun GameScreen() {
             isDailyMode = engine.isDailyMode,
             totalPlayers = network.totalPlayers,
             playerId = network.playerId,
+            board = if (engine.isDailyMode) network.dailyBoard else network.classicBoard,
+            ticker = network.ticker
+        )

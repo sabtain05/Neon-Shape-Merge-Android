@@ -103,3 +103,6 @@ fun GameScreen() {
         engine.activeDaySeed = utcDateSeed()
         loadScores()
         engine.particles.clear(); engine.shockwaves.clear(); engine.floatingTexts.clear()
+        val saved = storage.getString(boardKey(engine.isDailyMode))
+        if (saved == null || !engine.deserializeBoard(saved)) engine.reset()
+        frameTick++

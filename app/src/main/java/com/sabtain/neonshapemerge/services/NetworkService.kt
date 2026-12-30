@@ -43,3 +43,6 @@ class NetworkService(private val storage: StorageService) {
     }
 
     suspend fun initProfile(): Boolean {
+        playerId = getOrCreatePlayerId()
+        val savedName = (storage.getString("neon_username") ?: "").trim()
+        if (savedName.isNotEmpty()) {

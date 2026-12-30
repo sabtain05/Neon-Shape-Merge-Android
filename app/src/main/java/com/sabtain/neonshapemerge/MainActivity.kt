@@ -220,3 +220,6 @@ fun GameScreen() {
                                 }
                                 break
                             }
+                            current = change
+                        }
+                    }

@@ -112,3 +112,6 @@ private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
         }
         8 -> {
             drawPath(polygonPath(r * 0.50f, 8), color = col, style = stroke)
+            drawPath(polygonPath(r * 0.26f, 4), color = col, style = stroke)
+        }
+        else -> {

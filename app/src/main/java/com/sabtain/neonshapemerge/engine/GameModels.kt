@@ -25,3 +25,6 @@ data class Particle(
     var x: Float,
     var y: Float,
     var vx: Float,
+    var vy: Float,
+    val color: Color,
+    var life: Float,

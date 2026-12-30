@@ -67,3 +67,6 @@ class NeonShapeMergeTest {
     }
 
     @Test
+    fun boardSerializationRoundTrips() {
+        val engine = PhysicsEngine()
+        engine.reset()

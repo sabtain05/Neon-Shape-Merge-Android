@@ -121,3 +121,6 @@ fun GameCanvas(
                             ly += 18f
                         }
                         drawCircle(curCol.copy(alpha = 0.34f), radius = r, center = Offset(engine.hoverX, ghostY), style = Stroke(width = 2.2f))
+                    }
+
+                    for (orb in engine.orbs) {

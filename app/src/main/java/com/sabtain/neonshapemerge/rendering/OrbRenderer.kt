@@ -142,3 +142,6 @@ private fun starPath(outerR: Float, innerR: Float, points: Int): Path {
         val x = cos(a) * r
         val y = sin(a) * r
         if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)
+    }
+    path.close()
+    return path

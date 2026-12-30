@@ -127,3 +127,6 @@ private fun polygonPath(radius: Float, sides: Int): Path {
         val a = (i * 2f * PI.toFloat() / sides) - PI.toFloat() * 0.5f
         val x = cos(a) * radius
         val y = sin(a) * radius
+        if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)
+    }
+    path.close()

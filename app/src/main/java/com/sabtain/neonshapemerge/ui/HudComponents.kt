@@ -229,3 +229,5 @@ fun NameModalDialog(
                 }
             }
         }
+    }
+}

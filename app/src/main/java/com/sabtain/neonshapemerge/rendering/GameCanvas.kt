@@ -100,3 +100,6 @@ fun GameCanvas(
                             start = Offset(dx, GameConstants.DANGER_OFFSET_Y),
                             end = Offset(min(dx + 12f, GameConstants.BOX_WIDTH), GameConstants.DANGER_OFFSET_Y),
                             strokeWidth = 2.5f + engine.dangerGlow * 1.5f,
+                            cap = StrokeCap.Round
+                        )
+                        dx += 22f

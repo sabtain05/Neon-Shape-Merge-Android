@@ -121,3 +121,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         hitstopTimer = 0f
         screenShake = 0f
         accumulator = 0f
+        holdLevel = -1
+        queuedAfterNext = -1
+        maxTierReached = 0

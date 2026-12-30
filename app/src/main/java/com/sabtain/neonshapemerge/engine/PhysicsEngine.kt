@@ -82,3 +82,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
     fun advanceQueue() {
         currentLevel = nextLevel
+        if (queuedAfterNext >= 0) {
+            nextLevel = queuedAfterNext
+            queuedAfterNext = -1

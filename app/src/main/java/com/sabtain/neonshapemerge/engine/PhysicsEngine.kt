@@ -169,3 +169,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
     fun triggerGameOver() {
         if (phase == GamePhase.GAME_OVER) return
+        phase = GamePhase.GAME_OVER
+        dangerGlow = 1f
+        screenShake = 14f

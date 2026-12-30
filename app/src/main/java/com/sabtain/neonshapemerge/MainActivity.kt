@@ -121,3 +121,6 @@ fun GameScreen() {
             onSwap = { audio.playSwap() },
             onCollision = { spd, lvl -> audio.playCollision(spd, lvl) },
             onMerge = { lvl, combo -> audio.playMerge(lvl, combo) },
+            onSupernova = { audio.playSupernova() },
+            onGameOver = {
+                audio.playGameOver()

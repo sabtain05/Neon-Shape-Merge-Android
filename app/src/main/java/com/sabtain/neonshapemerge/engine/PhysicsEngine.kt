@@ -403,3 +403,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         repeat(count) {
             val ang = Random.nextFloat() * (2f * PI.toFloat())
             val spd = (70f + Random.nextFloat() * 190f) * speedScale
+            val life = 0.45f + Random.nextFloat() * 0.5f
+            particles.add(Particle(x, y, cos(ang) * spd, sin(ang) * spd, color, life, life, 3f + Random.nextFloat() * 4f))
+        }

@@ -253,3 +253,6 @@ fun GameScreen() {
                         Spacer(modifier = Modifier.height(18.dp))
                         Text("TAP TO RESTART", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                     }
+                }
+            }
+        }

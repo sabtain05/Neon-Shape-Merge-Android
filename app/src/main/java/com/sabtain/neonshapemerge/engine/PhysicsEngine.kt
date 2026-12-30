@@ -109,3 +109,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     }
 
     fun reset(timeMillis: Long = System.currentTimeMillis()) {
+        orbs.clear()
+        particles.clear()
+        shockwaves.clear()

@@ -121,3 +121,6 @@ class NetworkService(private val storage: StorageService) {
         if (username.isEmpty()) return
         val now = System.currentTimeMillis()
         val msg = if (tier >= 10) "$username hit SUPERNOVA!" else "$username forged Tier $tier!"
+        val diff = now - lastTickerMs
+        if (diff < 5000L || (msg == lastTickerMsg && diff < 30_000L)) return
+        lastTickerMs = now

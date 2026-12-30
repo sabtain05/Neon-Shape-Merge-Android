@@ -280,3 +280,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                         if (imp > maxImpact) { maxImpact = imp; maxImpactLvl = c.level }
                     }
                 } else if (c.x + c.radius > GameConstants.BOX_WIDTH) {
+                    val imp = abs(c.vx)
+                    c.x = GameConstants.BOX_WIDTH - c.radius
+                    c.vx *= -GameConstants.RESTITUTION

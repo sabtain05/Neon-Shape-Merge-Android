@@ -58,3 +58,6 @@ class NetworkService(private val storage: StorageService) {
         storage.setString("neon_username", username)
         val nowMs = System.currentTimeMillis()
         requestJson(
+            "PUT",
+            "${GameConstants.FIREBASE_DB_URL}/players/$playerId.json",
+            JSONObject().put("name", username).put("time", nowMs).toString()

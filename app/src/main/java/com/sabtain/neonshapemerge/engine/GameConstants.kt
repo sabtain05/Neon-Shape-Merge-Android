@@ -28,3 +28,6 @@ object GameConstants {
         Color(0xFF00FF6E),
         Color(0xFFFFF028),
         Color(0xFFFF9100),
+        Color(0xFFFF55AF),
+        Color(0xFF9B46FF),
+        Color(0xFF00FAAA),

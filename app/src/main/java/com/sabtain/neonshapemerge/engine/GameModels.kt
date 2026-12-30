@@ -28,3 +28,6 @@ data class Particle(
     var vy: Float,
     val color: Color,
     var life: Float,
+    val maxLife: Float,
+    val radius: Float
+)

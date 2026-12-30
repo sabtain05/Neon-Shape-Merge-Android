@@ -100,3 +100,6 @@ fun GameScreen() {
     fun switchMode() {
         if (engine.phase == GamePhase.PLAYING) saveBoard()
         engine.isDailyMode = !engine.isDailyMode
+        engine.activeDaySeed = utcDateSeed()
+        loadScores()
+        engine.particles.clear(); engine.shockwaves.clear(); engine.floatingTexts.clear()

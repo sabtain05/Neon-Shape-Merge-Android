@@ -196,3 +196,6 @@ fun GameScreen() {
         )
 
         Box(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxSize()

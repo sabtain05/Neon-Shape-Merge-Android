@@ -79,3 +79,6 @@ class NetworkService(private val storage: StorageService) {
 
     suspend fun fetchNetworkData() {
         val dayKey = utcDateSeed().toString()
+        val shallow = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/players.json?shallow=true")
+        val classic = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/leaderboard_classic.json?orderBy=%22score%22&limitToLast=10")
+        val daily = requestJson("GET", "${GameConstants.FIREBASE_DB_URL}/leaderboard_daily/$dayKey.json?orderBy=%22score%22&limitToLast=10")

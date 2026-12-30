@@ -64,3 +64,6 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
+fun GameScreen() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()

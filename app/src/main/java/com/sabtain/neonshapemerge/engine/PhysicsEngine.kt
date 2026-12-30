@@ -442,3 +442,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
             val vx = f[2].toFloatOrNull() ?: continue
             val vy = f[3].toFloatOrNull() ?: continue
             val lvl = f[4].toIntOrNull() ?: continue
+            val ang = f[5].toFloatOrNull() ?: continue
+            val angV = f[6].toFloatOrNull() ?: continue
+            val armedInt = f[7].toIntOrNull() ?: continue

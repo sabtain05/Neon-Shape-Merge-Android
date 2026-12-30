@@ -97,3 +97,6 @@ private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
     val stroke = Stroke(width = sw, cap = StrokeCap.Round, join = StrokeJoin.Round)
     when (level) {
         0 -> drawCircle(color = col, radius = r * 0.24f, center = Offset.Zero, style = stroke)
+        1 -> {
+            drawCircle(color = col, radius = r * 0.12f, center = Offset(-r * 0.25f, 0f))
+            drawCircle(color = col, radius = r * 0.12f, center = Offset(r * 0.25f, 0f))

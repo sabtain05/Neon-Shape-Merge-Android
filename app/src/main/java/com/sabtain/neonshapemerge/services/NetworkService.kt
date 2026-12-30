@@ -133,3 +133,6 @@ class NetworkService(private val storage: StorageService) {
     fun computeNextRival(isDaily: Boolean, currentScore: Int): RivalInfo {
         val board = if (isDaily) dailyBoard else classicBoard
         for (i in board.lastIndex downTo 0) {
+            val e = board[i]
+            if (e.id != playerId && e.score > currentScore) {
+                return RivalInfo(name = e.name, pointsNeeded = e.score - currentScore)

@@ -139,3 +139,6 @@ class AudioHapticService(
             playTone(false, 132.0 - min(level, 9) * 5.0, 42.0, 0.24, 0.42f)
         }
     }
+
+    fun playSupernova() {
+        if (isMuted) return

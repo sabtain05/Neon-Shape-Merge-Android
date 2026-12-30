@@ -115,3 +115,6 @@ fun GameScreen() {
         return (px - offX) / max(sc, 0.001f)
     }
 
+    LaunchedEffect(Unit) {
+        engine.callbacks = EngineCallbacks(
+            onDrop = { audio.playDrop(it) },

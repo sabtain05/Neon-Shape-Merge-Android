@@ -94,3 +94,6 @@ fun GameScreen() {
     fun saveBoard() {
         if (engine.phase == GamePhase.PLAYING) {
             storage.setString(boardKey(engine.isDailyMode), engine.serializeBoard())
+        }
+    }
+

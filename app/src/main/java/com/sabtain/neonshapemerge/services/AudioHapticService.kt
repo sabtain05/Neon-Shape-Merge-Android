@@ -49,3 +49,6 @@ class AudioHapticService(
         try {
             vibrator?.vibrate(VibrationEffect.createOneShot(ms, amplitude.coerceIn(1, 255)))
         } catch (_: Exception) {
+        }
+    }
+

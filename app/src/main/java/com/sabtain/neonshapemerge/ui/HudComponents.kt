@@ -196,3 +196,6 @@ fun NameModalDialog(
     onSave: () -> Unit,
     onSecondary: () -> Unit
 ) {
+    Dialog(onDismissRequest = { if (isEdit) onSecondary() }) {
+        Column(
+            modifier = Modifier

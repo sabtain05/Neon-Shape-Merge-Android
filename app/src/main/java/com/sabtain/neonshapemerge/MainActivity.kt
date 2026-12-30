@@ -202,3 +202,6 @@ fun GameScreen() {
                 .padding(horizontal = 10.dp)
                 .onSizeChanged { canvasSize = it }
                 .pointerInput(Unit) {
+                    awaitEachGesture {
+                        val down = awaitFirstDown()
+                        if (engine.phase == GamePhase.PLAYING && !showNameModal) {

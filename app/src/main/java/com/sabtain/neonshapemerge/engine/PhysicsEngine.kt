@@ -76,3 +76,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
     }
 
     fun setAimX(boxLocalX: Float) {
+        val r = GameConstants.LevelRadii[currentLevel]
+        hoverX = boxLocalX.coerceIn(r + 5f, GameConstants.BOX_WIDTH - r - 5f)
+    }

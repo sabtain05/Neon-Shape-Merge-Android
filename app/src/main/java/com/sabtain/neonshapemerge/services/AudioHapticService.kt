@@ -157,3 +157,4 @@ class AudioHapticService(
             playTone(true, n, n * 0.96, 0.22, 0.32f, i * 110L)
         }
     }
+}

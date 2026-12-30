@@ -79,3 +79,6 @@ fun GameCanvas(
                             style = Stroke(width = 14f * a)
                         )
                     }
+
+                    if (engine.dangerGlow > 0.01f) {
+                        val pulse = 0.35f + 0.25f * sin(engine.elapsedTime * 10f)

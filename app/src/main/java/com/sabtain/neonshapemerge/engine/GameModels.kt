@@ -46,3 +46,6 @@ data class FloatingText(
     val x: Float,
     var y: Float,
     val text: String,
+    val color: Color,
+    var life: Float,
+    val maxLife: Float

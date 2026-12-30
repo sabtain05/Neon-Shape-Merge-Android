@@ -52,3 +52,6 @@ fun DrawScope.drawNeonOrb(
                     1f to baseCol.copy(alpha = 0.95f * alpha),
                     center = Offset.Zero,
                     radius = sr
+                ),
+                radius = sr,
+                center = Offset.Zero

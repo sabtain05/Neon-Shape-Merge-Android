@@ -28,3 +28,6 @@ import com.sabtain.neonshapemerge.engine.GamePhase
 import com.sabtain.neonshapemerge.engine.PhysicsEngine
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.sin
+import kotlin.random.Random
+

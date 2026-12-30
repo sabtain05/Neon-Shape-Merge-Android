@@ -148,3 +148,6 @@ fun GameCanvas(
                         )
                     }
 
+                    for (p in engine.particles) {
+                        val a = (p.life / p.maxLife).coerceIn(0f, 1f)
+                        val pos = Offset(p.x, p.y)

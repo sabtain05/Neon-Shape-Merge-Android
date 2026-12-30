@@ -94,3 +94,4 @@ class NeonShapeMergeTest {
         assertEquals("Sabtain05", entries.first().name)
         assertEquals(18420, entries.first().score)
     }
+}

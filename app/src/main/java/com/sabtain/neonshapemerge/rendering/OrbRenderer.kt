@@ -40,3 +40,6 @@ fun DrawScope.drawNeonOrb(
                     colors = listOf(baseCol.copy(alpha = 0.42f * alpha), Color.Transparent),
                     center = Offset.Zero,
                     radius = sr * 1.38f
+                ),
+                radius = sr * 1.38f,
+                center = Offset.Zero

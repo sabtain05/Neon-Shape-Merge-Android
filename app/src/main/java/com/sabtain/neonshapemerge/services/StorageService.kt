@@ -7,3 +7,6 @@ class StorageService(context: Context) {
     private val prefs: SharedPreferences =
         context.getSharedPreferences("neon_shape_merge_prefs", Context.MODE_PRIVATE)
 
+    fun getString(key: String): String? = prefs.getString(key, null)
+
+    fun getInt(key: String, fallback: Int = 0): Int = prefs.getInt(key, fallback)

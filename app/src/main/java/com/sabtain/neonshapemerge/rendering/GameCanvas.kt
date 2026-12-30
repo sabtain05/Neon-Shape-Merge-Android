@@ -115,3 +115,6 @@ fun GameCanvas(
                                 color = curCol.copy(alpha = 0.38f),
                                 start = Offset(engine.hoverX, ly),
                                 end = Offset(engine.hoverX, min(ly + 9f, ghostY - r)),
+                                strokeWidth = 2.2f,
+                                cap = StrokeCap.Round
+                            )

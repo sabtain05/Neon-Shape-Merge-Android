@@ -43,3 +43,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
 
     var hoverX = GameConstants.BOX_WIDTH * 0.5f
     var dropTimer = 0f
+    var hitstopTimer = 0f
+    var score = 0
+    var highScoreClassic = 0

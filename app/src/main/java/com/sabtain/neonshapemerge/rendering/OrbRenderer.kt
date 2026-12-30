@@ -118,3 +118,6 @@ private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
             drawPath(starPath(r * 0.54f, r * 0.28f, 8), color = col, style = stroke)
             drawCircle(color = col, radius = r * 0.18f, center = Offset.Zero)
         }
+    }
+}
+

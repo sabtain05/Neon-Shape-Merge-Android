@@ -124,3 +124,6 @@ fun EvolutionRingBar(maxTierReached: Int, elapsedTime: Float) {
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically
     ) {
+        for (i in 0..9) {
+            val unlocked = i <= maxTierReached
+            MiniOrb(i, 5.5f + i * 0.72f, alpha = if (unlocked) 1f else 0.25f, angleRad = if (unlocked) elapsedTime * 0.5f else 0f)

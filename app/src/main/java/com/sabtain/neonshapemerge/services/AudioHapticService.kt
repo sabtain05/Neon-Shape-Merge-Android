@@ -100,3 +100,6 @@ class AudioHapticService(
                 track.stop()
                 track.release()
             } catch (_: Exception) {
+            }
+        }
+    }

@@ -37,3 +37,6 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.sabtain.neonshapemerge.engine.EngineCallbacks
+import com.sabtain.neonshapemerge.engine.GameConstants
+import com.sabtain.neonshapemerge.engine.GamePhase
+import com.sabtain.neonshapemerge.engine.PhysicsEngine

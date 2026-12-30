@@ -265,3 +265,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                 if (c.dead) continue
                 c.vy += GameConstants.GRAVITY * sdt
                 c.x += c.vx * sdt
+                c.y += c.vy * sdt
+                c.angle += c.angVel * sdt
+                c.angVel *= 0.997f

@@ -49,3 +49,6 @@ fun DrawScope.drawNeonOrb(
                 brush = Brush.radialGradient(
                     0f to Color(0xFF0A0F21).copy(alpha = alpha),
                     0.72f to baseCol.copy(alpha = 0.48f * alpha),
+                    1f to baseCol.copy(alpha = 0.95f * alpha),
+                    center = Offset.Zero,
+                    radius = sr

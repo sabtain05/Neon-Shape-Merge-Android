@@ -94,3 +94,6 @@ fun DrawScope.drawNeonOrb(
 private fun DrawScope.drawTierGlyph(r: Float, level: Int, alpha: Float) {
     val col = Color.White.copy(alpha = 0.92f * alpha)
     val sw = max(1.2f, r * 0.085f)
+    val stroke = Stroke(width = sw, cap = StrokeCap.Round, join = StrokeJoin.Round)
+    when (level) {
+        0 -> drawCircle(color = col, radius = r * 0.24f, center = Offset.Zero, style = stroke)

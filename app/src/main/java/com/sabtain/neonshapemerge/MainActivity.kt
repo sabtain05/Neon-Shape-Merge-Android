@@ -142,3 +142,6 @@ fun GameScreen() {
             nameInput = ""
             nameModalIsEdit = false
             showNameModal = true
+        }
+        launch {
+            while (isActive) {

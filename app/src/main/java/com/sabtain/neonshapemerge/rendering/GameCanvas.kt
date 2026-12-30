@@ -94,3 +94,6 @@ fun GameCanvas(
 
                     val dangerAlpha = (0.5f + 0.45f * sin(engine.elapsedTime * (4f + engine.dangerGlow * 10f))).coerceIn(0f, 1f)
                     var dx = 0f
+                    while (dx < GameConstants.BOX_WIDTH) {
+                        drawLine(
+                            color = GameConstants.DangerRed.copy(alpha = dangerAlpha),

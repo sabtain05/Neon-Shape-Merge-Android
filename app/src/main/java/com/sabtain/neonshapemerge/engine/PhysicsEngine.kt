@@ -316,3 +316,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
                     val dist2 = dx * dx + dy * dy
                     val rSum = a.radius + b.radius
                     if (dist2 < rSum * rSum) {
+                        val dist = max(0.1f, sqrt(dist2))
+                        a.armed = true; b.armed = true
+                        if (a.level == b.level) {

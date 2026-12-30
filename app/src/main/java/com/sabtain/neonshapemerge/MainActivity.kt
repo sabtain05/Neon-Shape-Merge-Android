@@ -43,3 +43,6 @@ import com.sabtain.neonshapemerge.engine.PhysicsEngine
 import com.sabtain.neonshapemerge.engine.utcDateSeed
 import com.sabtain.neonshapemerge.rendering.GameCanvas
 import com.sabtain.neonshapemerge.services.AudioHapticService
+import com.sabtain.neonshapemerge.services.NetworkService
+import com.sabtain.neonshapemerge.services.StorageService
+import com.sabtain.neonshapemerge.ui.EvolutionRingBar

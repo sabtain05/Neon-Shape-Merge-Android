@@ -7,3 +7,6 @@ plugins {
 android {
     namespace = "com.sabtain.neonshapemerge"
     compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.sabtain.neonshapemerge"

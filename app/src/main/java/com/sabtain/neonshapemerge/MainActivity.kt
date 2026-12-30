@@ -148,3 +148,6 @@ fun GameScreen() {
                 network.fetchNetworkData()
                 delay(15_000L)
             }
+        }
+        var lastNs = 0L
+        while (isActive) {

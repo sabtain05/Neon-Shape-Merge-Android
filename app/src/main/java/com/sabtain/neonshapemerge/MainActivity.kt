@@ -235,3 +235,6 @@ fun GameScreen() {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text("NEON SHAPE-MERGE", color = GameConstants.NeonCyan, fontSize = 28.sp, fontWeight = FontWeight.Black, textAlign = TextAlign.Center)
                         Spacer(modifier = Modifier.height(14.dp))
+                        Text("DRAG TO AIM  •  RELEASE TO DROP", color = Color.White.copy(alpha = 0.72f), fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+                        Spacer(modifier = Modifier.height(20.dp))
+                        Text("TAP TO START", color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)

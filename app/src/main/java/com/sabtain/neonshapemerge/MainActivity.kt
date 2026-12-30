@@ -268,3 +268,6 @@ fun GameScreen() {
     }
 
     if (showNameModal) {
+        NameModalDialog(
+            text = nameInput,
+            isEdit = nameModalIsEdit,

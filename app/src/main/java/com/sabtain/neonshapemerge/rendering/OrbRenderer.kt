@@ -139,3 +139,6 @@ private fun starPath(outerR: Float, innerR: Float, points: Int): Path {
     for (i in 0 until total) {
         val r = if (i % 2 == 0) outerR else innerR
         val a = (i * PI.toFloat() / points) - PI.toFloat() * 0.5f
+        val x = cos(a) * r
+        val y = sin(a) * r
+        if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)

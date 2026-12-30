@@ -82,3 +82,6 @@ fun GameScreen() {
     fun boardKey(daily: Boolean) = if (daily) "neon_board_daily" else "neon_board_classic"
 
     fun loadScores() {
+        engine.highScoreClassic = storage.getInt("neon_high_classic", 0)
+        engine.highScoreDaily = storage.getInt("neon_high_daily_${utcDateSeed()}", 0)
+    }

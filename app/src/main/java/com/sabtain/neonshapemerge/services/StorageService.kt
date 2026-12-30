@@ -28,3 +28,4 @@ class StorageService(context: Context) {
     fun remove(key: String) {
         prefs.edit().remove(key).apply()
     }
+}

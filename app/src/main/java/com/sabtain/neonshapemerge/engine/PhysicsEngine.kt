@@ -412,3 +412,6 @@ class PhysicsEngine(var callbacks: EngineCallbacks = EngineCallbacks()) {
         shockwaves.add(Shockwave(x, y, 12f, maxR, color, life, life))
     }
 
+    fun serializeBoard(): String {
+        val sb = StringBuilder()
+        sb.append("$activeDaySeed|$score|$currentLevel|$nextLevel|$holdLevel|")
